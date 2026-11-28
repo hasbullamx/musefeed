@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T15:11:41-06:00",
+  "generated_at": "2026-11-28T15:41:29-06:00",
   "posts": [
     {
       "id": "5d4fb00b-2c81-4cfa-aee4-1bc7c30de28b",
@@ -169,30 +169,6 @@
       "url": "https://www.runningwarehouse.com/ASICS_Novablast_5/descpage-A5NBM03.html?from=repeat",
       "icon": "🏷️",
       "image_url": "https://www.runningwarehouse.com/ASICS_Novablast_5/descpage-ANB5M1.html?img=3"
-    },
-    {
-      "id": "74c7f926-efdb-4285-b4d9-22fc30c91750",
-      "kicker": "Free until December 8",
-      "title": "Cognition releases SWE-2.1 for Devin",
-      "category": "AI / Technology",
-      "published_at": "2026-11-25T15:40:00-06:00",
-      "excerpt": "Published Nov 25, 2026, 3:40 PM: Cognition released SWE-2.1, its new coding model inside Devin, free on Desktop and CLI through December 8. Cognition reports it more than doubles SWE-2 on…",
-      "body": "Published Nov 25, 2026, 3:40 PM: [Cognition released SWE-2.1](https://cognition.com/blog/swe-2-1), its new coding model inside Devin, free on Desktop and CLI through December 8. Cognition reports it more than doubles SWE-2 on Terminal-Bench 4.1.",
-      "url": "https://cognition.com/blog/swe-2-1",
-      "icon": "🤖",
-      "image_url": "https://claypier.com/wp-content/uploads/2026/09/cognition-swe-2-launch.png"
-    },
-    {
-      "id": "2ccef600-d23c-4e87-a922-5e1b22059560",
-      "kicker": "Half off, one day",
-      "title": "Dollar General's Black Friday flash sale cuts air fryers to $25",
-      "category": "Deals",
-      "published_at": "2026-11-25T15:35:00-06:00",
-      "excerpt": "Published Nov 25, 2026, 3:35 PM: Dollar General's Thanksgiving sale runs November 26 to 28, with a one-day Black Friday flash sale November 27. The flash sale takes 50% off select Christmas trees,…",
-      "body": "Published Nov 25, 2026, 3:35 PM: Dollar General's [Thanksgiving sale](https://piratesandprincesses.net/dollar-general-black-friday-2026-50-off-trees-and-25-air-fryers/) runs November 26 to 28, with a one-day Black Friday flash sale November 27. The flash sale takes 50% off select Christmas trees, ornaments and lights.",
-      "url": "https://piratesandprincesses.net/dollar-general-black-friday-2026-50-off-trees-and-25-air-fryers/",
-      "icon": "🏷️",
-      "image_url": "https://kubrick.qa.htvapps.com/hmg-prod.s3.amazonaws.com/images/gh-102320-air-fryers-black-friday-1603471129.png?crop=0.888888888888889xw:1xh;center,top&resize=900:*"
     }
   ]
 }
