@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T07:41:12-06:00",
+  "generated_at": "2026-11-29T08:12:15-06:00",
   "posts": [
+    {
+      "id": "9d640746-fa85-4630-a35b-213b7a8783f0",
+      "kicker": "The morning update",
+      "title": "18TB hard drives fell from $399 to $275",
+      "category": "PC Hardware",
+      "published_at": "2026-11-29T07:44:38-06:00",
+      "excerpt": "Published Nov 29, 2026, 7:41 AM: Sheley's tracker, updated this morning, still finds hard drives and SSDs the only category with a real drop. Of the listings it logged, 14% were cut by 5% or more.",
+      "body": "Published Nov 29, 2026, 7:41 AM: [Sheley's tracker](https://sheley.org/reports/black-friday-2026/), updated this morning, still finds hard drives and SSDs the only category with a real drop. Of the listings it logged, 14% were cut by 5% or more.",
+      "url": "https://sheley.org/reports/black-friday-2026/",
+      "icon": "📰",
+      "image_url": "https://www.pcguide.com/wp-content/uploads/2024/04/seagate-ironwolf-pro-18tb-hdd.jpg"
+    },
     {
       "id": "a1906a4c-9c73-4602-af34-a454bd668c43",
       "kicker": "Cheaper by reuse",
