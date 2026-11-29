@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T20:11:58-06:00",
+  "generated_at": "2026-11-28T21:11:42-06:00",
   "posts": [
+    {
+      "id": "38a99b5b-cbc7-40e3-9cb6-f27da908bfd5",
+      "kicker": "The plan decides",
+      "title": "OPM's staffing rule takes effect November 30",
+      "category": "Federal workforce",
+      "published_at": "2026-11-28T21:10:46-06:00",
+      "excerpt": "Published Nov 28, 2026, 9:09 PM: OPM's new staffing rule takes effect Monday, November 30, directing agencies to hire to their highest-need roles under Annual Staffing Plans overseen by a Strategic…",
+      "body": "Published Nov 28, 2026, 9:09 PM: [OPM's new staffing rule](https://ffeba.com/news/opms-new-staffing-rule-takes-effect-november-30/) takes effect Monday, November 30, directing agencies to hire to their highest-need roles under Annual Staffing Plans overseen by a Strategic Hiring Committee. The governmentwide Federal Employee Viewpoint Survey ends with it, replaced by agency-run annual surveys built around 10 required items.",
+      "url": "https://ffeba.com/news/opms-new-staffing-rule-takes-effect-november-30/",
+      "icon": "📰",
+      "image_url": "https://cdn.govexec.com/media/img/cd/2026/03/05/030526_Getty_GovExec_SchedulePolicyCareer/860x394.jpg?1772726486"
+    },
     {
       "id": "f6742668-367c-4314-9e22-72bcb42d5765",
       "kicker": "Today only",
