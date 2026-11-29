@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T03:41:05-06:00",
+  "generated_at": "2026-11-29T03:43:56-06:00",
   "posts": [
+    {
+      "id": "d24fd91a-9345-4269-8fdd-dcae46842b0e",
+      "kicker": "Storage finally moves",
+      "title": "SN7100 2TB falls to $277.80",
+      "category": "PC Hardware",
+      "published_at": "2026-11-29T03:39:00-06:00",
+      "excerpt": "Published Nov 29, 2026, 3:39 AM: TechFuel's November 28 price check has Western Digital's SN7100 2TB down to $277.80 at Newegg. Samsung's 9100 PRO 2TB also restocked Saturday at $349.99, after…",
+      "body": "Published Nov 29, 2026, 3:39 AM: [TechFuel's November 28 price check](https://techfuelhq.com/articles/black-friday-pc-parts-deals-2026/) has Western Digital's SN7100 2TB down to $277.80 at Newegg. Samsung's 9100 PRO 2TB also restocked Saturday at $349.99, after selling out Friday.",
+      "url": "https://techfuelhq.com/articles/black-friday-pc-parts-deals-2026/",
+      "icon": "📰",
+      "image_url": "https://m.media-amazon.com/images/I/51JqypS8qlL.jpg"
+    },
     {
       "id": "8ba1e243-910c-4963-bc6b-d1762143edac",
       "kicker": "A skeptical bench",
@@ -133,18 +145,6 @@
       "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
       "icon": "🤠",
       "image_url": "https://i.gzn.jp/img/2026/01/13/fcc-approves-spacex-7500/02_m.jpg"
-    },
-    {
-      "id": "f1159eca-392c-4c67-9d15-55340642da64",
-      "kicker": "A faster clock, in Texas",
-      "title": "Minnesota kids' cases move to Houston judge",
-      "category": "ORR / UAC",
-      "published_at": "2026-11-26T03:41:21-06:00",
-      "excerpt": "Immigration Judge Jason L. Stern of Houston has taken over juvenile dockets from Minnesota's Fort Snelling court, presiding by video while the children must appear in person. Attorneys told MPR News…",
-      "body": "[Immigration Judge Jason L. Stern of Houston](https://immigration-analytics.com/2026/11/25/unaccompanied-children-cases-minnesota-houston-judge/) has taken over juvenile dockets from Minnesota's Fort Snelling court, presiding by video while the children must appear in person. Attorneys told MPR News he is setting deadlines a lot faster, with asylum and other applications due in December and January.",
-      "url": "https://immigration-analytics.com/2026/11/25/unaccompanied-children-cases-minnesota-houston-judge/",
-      "icon": "🤠",
-      "image_url": "https://www.louisianafirstnews.com/wp-content/uploads/sites/80/2026/01/AP26031733369589-e1769895580515.jpg?w=1280"
     }
   ]
 }
