@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T17:11:00-06:00",
+  "generated_at": "2026-11-29T17:41:18-06:00",
   "posts": [
     {
       "id": "9d640746-fa85-4630-a35b-213b7a8783f0",
@@ -145,18 +145,6 @@
       "url": "https://savingtowardabetterlife.com/2026/11/dollar-general-black-friday-2026/",
       "icon": "🏷️",
       "image_url": "https://gcanywhere.com/wp-content/uploads/2024/11/112424_dollargeneral.png"
-    },
-    {
-      "id": "80c80b89-907e-46e6-8cef-a057592bd5c0",
-      "kicker": "Everything is a plugin",
-      "title": "Pydantic ships Pax, a terminal coding agent",
-      "category": "AI / Technology",
-      "published_at": "2026-11-26T17:40:00-06:00",
-      "excerpt": "Pydantic released Pax, a terminal coding agent where everything is a plugin, including the coding agent itself. On GPT-6.2 Sol, a run cost $9.21 against Codex's $21.05.",
-      "body": "[Pydantic released Pax](https://pydantic.dev/articles/pax-harness-beta), a terminal coding agent where everything is a plugin, including the coding agent itself. On GPT-6.2 Sol, a run cost $9.21 against Codex's $21.05.",
-      "url": "https://pydantic.dev/articles/pax-harness-beta",
-      "icon": "🤖",
-      "image_url": "https://www.tinytooltown.com/thumbnails/ppxai.webp"
     }
   ]
 }
