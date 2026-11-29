@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T05:11:12-06:00",
+  "generated_at": "2026-11-29T05:40:57-06:00",
   "posts": [
     {
       "id": "d24fd91a-9345-4269-8fdd-dcae46842b0e",
@@ -133,18 +133,6 @@
       "url": "https://pydantic.dev/articles/pax-harness-beta",
       "icon": "🤖",
       "image_url": "https://www.tinytooltown.com/thumbnails/ppxai.webp"
-    },
-    {
-      "id": "57af7468-b63f-4fa7-8abc-7242f9c68337",
-      "kicker": "Data centers, in orbit",
-      "title": "FCC clears SpaceX to launch 1 million Starmind satellites",
-      "category": "Texas Business",
-      "published_at": "2026-11-26T05:39:00-06:00",
-      "excerpt": "Musk said he anticipates the first Starmind spacecraft launching in the third quarter of 2027. SpaceX will manufacture the satellites in Bastrop, Texas, about 350 miles north of Starbase.",
-      "body": "Musk said he anticipates the [first Starmind spacecraft launching in the third quarter of 2027](https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/). SpaceX will manufacture the satellites in Bastrop, Texas, about 350 miles north of Starbase.",
-      "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
-      "icon": "🤠",
-      "image_url": "https://i.gzn.jp/img/2026/01/13/fcc-approves-spacex-7500/02_m.jpg"
     }
   ]
 }
