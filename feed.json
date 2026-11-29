@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T21:11:42-06:00",
+  "generated_at": "2026-11-28T21:41:33-06:00",
   "posts": [
     {
       "id": "38a99b5b-cbc7-40e3-9cb6-f27da908bfd5",
@@ -145,18 +145,6 @@
       "url": "https://wccftech.com/__trashed-18/",
       "icon": "🤠",
       "image_url": "https://eu-images.contentstack.com/v3/assets/blt8eb3cdfc1fce5194/blt5613c05fe517f376/6a7b13860dd8b22257329ee6/Screenshot_2026-08-11_075753.png?width=1400&auto=webp&quality=80&disable=upscale"
-    },
-    {
-      "id": "6ea70a3c-6c8a-4c05-a454-70d1f1a543b9",
-      "kicker": "A prebuilt, priced plainly",
-      "title": "CyberPowerPC Black Friday sale starts at $1,665",
-      "category": "PC Hardware",
-      "published_at": "2026-11-25T21:39:00-06:00",
-      "excerpt": "Published Nov 25, 2026, 9:39 PM: CyberPowerPC's Black Friday sale pairs an RTX 5060 with 16GB of DDR5 memory and a 1TB SSD. Enter BLACKFRIDAY at checkout for 5% off qualifying orders of $999 or more.",
-      "body": "Published Nov 25, 2026, 9:39 PM: [CyberPowerPC's Black Friday sale](https://www.cyberpowergaming.com/current-mega-special-deals/) pairs an RTX 5060 with 16GB of DDR5 memory and a 1TB SSD. Enter BLACKFRIDAY at checkout for 5% off qualifying orders of $999 or more.",
-      "url": "https://www.cyberpowergaming.com/current-mega-special-deals/",
-      "icon": "📰",
-      "image_url": "https://www.pcguide.com/wp-content/uploads/2025/11/CyberPowerPC-Gamer-Xtreme-VR-Gaming-PC.jpg"
     }
   ]
 }
