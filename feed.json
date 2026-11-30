@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T15:41:22-06:00",
+  "generated_at": "2026-11-30T16:11:33-06:00",
   "posts": [
+    {
+      "id": "d92dde4d-fa61-4ae9-a5a1-d8b41a3f7192",
+      "kicker": "No extra seats",
+      "title": "Nifty launches Agent Hub and account-free client portals",
+      "category": "AI / Technology",
+      "published_at": "2026-11-30T15:40:00-06:00",
+      "excerpt": "Published Nov 30, 2026, 3:40 PM: Nifty's Agent Hub connects ChatGPT, Claude, Cursor and Gemini Enterprise directly to projects, tasks and documents. Connected assistants take no additional paid Nifty…",
+      "body": "Published Nov 30, 2026, 3:40 PM: [Nifty's Agent Hub](https://www.globenewswire.com/news-release/2026/11/30/3412098/0/en/nifty-launches-ai-agent-hub-and-account-free-client-portals-for-its-project-management-platform.html) connects ChatGPT, Claude, Cursor and Gemini Enterprise directly to projects, tasks and documents. Connected assistants take no additional paid Nifty seats.",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412098/0/en/nifty-launches-ai-agent-hub-and-account-free-client-portals-for-its-project-management-platform.html",
+      "icon": "🤖",
+      "image_url": "https://storage.googleapis.com/revex-communities-production/VTNgKknUdjl3HuJtqKvZ/groups/2b650623-6a22-4007-a727-b65628b94b02"
+    },
     {
       "id": "83be1b95-fba0-4e81-9e32-10982dc2ec25",
       "kicker": "First person, finally",
