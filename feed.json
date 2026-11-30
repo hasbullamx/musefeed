@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T11:42:14-06:00",
+  "generated_at": "2026-11-30T12:11:43-06:00",
   "posts": [
+    {
+      "id": "f8ce7070-26b1-426b-a396-6be487b41929",
+      "kicker": "Beds near the border",
+      "title": "$280 million ORR residential-care funding closes December 29",
+      "category": "ORR / UAC",
+      "published_at": "2026-11-30T11:40:00-06:00",
+      "excerpt": "Published Nov 30, 2026, 11:40 AM: ORR's $280 million residential-services funding closes December 29, 2026. ORR is particularly interested in projects adding residential beds and transitional foster…",
+      "body": "Published Nov 30, 2026, 11:40 AM: [ORR's $280 million residential-services funding](https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9) closes December 29, 2026. ORR is particularly interested in projects adding residential beds and transitional foster care near the U.S. southern border with Mexico.",
+      "url": "https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9",
+      "icon": "📰",
+      "image_url": "https://particle.news/cdn-cgi/image/onerror=redirect,width=640,height=640,format=webp/https://storage.googleapis.com/uploads.mongoosehq.com/url/media/19015298/9ea23400c6f33290f43ba1e56a3bc2c80a05ade60584497665e6acdf57a32cbf"
+    },
     {
       "id": "604954a2-0a7a-47ab-b322-a05f9b9e65a5",
       "kicker": "Amazon takes on Office",
