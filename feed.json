@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T13:42:33-06:00",
+  "generated_at": "2026-11-30T14:12:56-06:00",
   "posts": [
+    {
+      "id": "83be1b95-fba0-4e81-9e32-10982dc2ec25",
+      "kicker": "First person, finally",
+      "title": "GTA 6 jailbreak patch adds first-person mode and 40 FPS",
+      "category": "PS5 Jailbreak",
+      "published_at": "2026-11-30T13:40:00-06:00",
+      "excerpt": "Published Nov 30, 2026, 1:40 PM: VI-Patch v1.5 switches GTA 6 to first-person with R3 + D-pad Right. It only runs on consoles on firmware 11.60 through 13.60, targeting game build 01.002.001.",
+      "body": "Published Nov 30, 2026, 1:40 PM: [VI-Patch v1.5](https://retrobroker.com/en-US/us/blog/gta-6-jailbroken-ps5-mods-performance) switches GTA 6 to first-person with R3 + D-pad Right. It only runs on consoles on firmware 11.60 through 13.60, targeting game build 01.002.001.",
+      "url": "https://retrobroker.com/en-US/us/blog/gta-6-jailbroken-ps5-mods-performance",
+      "icon": "🎮",
+      "image_url": "https://retrobroker.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fretrobroker%2Fblog%2Fgame_gta_6_vice_city_01_789020bed2%2Fgame_gta_6_vice_city_01_789020bed2.jpg&w=3840&q=75"
+    },
     {
       "id": "f8ce7070-26b1-426b-a396-6be487b41929",
       "kicker": "Beds near the border",
