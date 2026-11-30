@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T17:41:18-06:00",
+  "generated_at": "2026-11-29T18:12:54-06:00",
   "posts": [
+    {
+      "id": "177bb87c-2dc3-4b1e-957f-bc2ae9a7e5db",
+      "kicker": "The field, measured",
+      "title": "Brownsville half median is 2:32:05",
+      "category": "Running",
+      "published_at": "2026-11-29T17:42:14-06:00",
+      "excerpt": "Published Nov 29, 2026, 5:40 PM: HalfRuns puts the Brownsville half-marathon median at 2:32:05 across 1,090 finishes from 2022 to 2025. Only 31.5% of finishers break 2:15, so a 2:05–2:15 finish would…",
+      "body": "Published Nov 29, 2026, 5:40 PM: [HalfRuns](https://halfruns.com/half-marathon-times/texas/brownsville-chief-of-police-inaugural-marathon-tx) puts the Brownsville half-marathon median at 2:32:05 across 1,090 finishes from 2022 to 2025. Only 31.5% of finishers break 2:15, so a 2:05–2:15 finish would land well ahead of most of the field.",
+      "url": "https://halfruns.com/half-marathon-times/texas/brownsville-chief-of-police-inaugural-marathon-tx",
+      "icon": "🏈",
+      "image_url": "https://trerc.tamu.edu/wp-content/uploads/2026/06/Brownsville-Texas.jpg"
+    },
     {
       "id": "9d640746-fa85-4630-a35b-213b7a8783f0",
       "kicker": "The morning update",
