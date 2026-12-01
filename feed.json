@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T17:41:53-06:00",
+  "generated_at": "2026-11-30T18:12:36-06:00",
   "posts": [
+    {
+      "id": "b7ad31e2-144c-43b4-ac57-2705b859bfab",
+      "kicker": "Brownsville's record water pledge",
+      "title": "SpaceX commits $220 million to expand Brownsville water infrastructure",
+      "category": "Texas",
+      "published_at": "2026-11-30T17:40:00-06:00",
+      "excerpt": "Published Nov 30, 2026, 5:40 PM: SpaceX's $220 million commitment will add 20 million gallons of daily water capacity for Brownsville and Cameron County. The company says the work would otherwise…",
+      "body": "Published Nov 30, 2026, 5:40 PM: [SpaceX's $220 million commitment](https://texasborderbusiness.com/spacex-commits-220-million-to-expand-brownsville-water-infrastructure/) will add 20 million gallons of daily water capacity for Brownsville and Cameron County. The company says the work would otherwise have cost local customers more than $370 million over 25 years.",
+      "url": "https://texasborderbusiness.com/spacex-commits-220-million-to-expand-brownsville-water-infrastructure/",
+      "icon": "🤠",
+      "image_url": "https://www.rgvbusinessjournal.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-30-at-12.41.28-AM-1024x768.jpeg"
+    },
     {
       "id": "d92dde4d-fa61-4ae9-a5a1-d8b41a3f7192",
       "kicker": "No extra seats",
