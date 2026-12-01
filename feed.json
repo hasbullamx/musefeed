@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T21:41:37-06:00",
+  "generated_at": "2026-11-30T21:44:14-06:00",
   "posts": [
+    {
+      "id": "896b61d0-6b1e-4109-83dc-c8620cc7cb7e",
+      "kicker": "Power, named at last",
+      "title": "SpaceX to use Bloom fuel cells for Texas AI data center",
+      "category": "Texas",
+      "published_at": "2026-11-30T21:40:00-06:00",
+      "excerpt": "Published Nov 30, 2026, 9:40 PM: SpaceX plans about 4.3 gigawatts of Bloom Energy fuel cells for its Starbase AI data center, according to a November 13 Texas air-quality permit filing Bloomberg…",
+      "body": "Published Nov 30, 2026, 9:40 PM: [SpaceX plans about 4.3 gigawatts of Bloom Energy fuel cells](https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021) for its Starbase AI data center, according to a November 13 Texas air-quality permit filing Bloomberg obtained. The filing says the center would train an AI model for SpaceX's planned Starmind orbital data-center network.",
+      "url": "https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021",
+      "icon": "🤠",
+      "image_url": "https://robotsatlas.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fjedjeeny%2Fproduction%2F841ed9f9deb79f396040751ec7f6bebd5dd9c094-2304x1296.png%3Fw%3D1200%26fit%3Dmax%26auto%3Dformat&w=828&q=75&dpl=dpl_Amt1jwZSVBfTouxX8m6Ue5MgqfKY"
+    },
     {
       "id": "b7ad31e2-144c-43b4-ac57-2705b859bfab",
       "kicker": "Brownsville's record water pledge",
