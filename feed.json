@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T17:11:53-06:00",
+  "generated_at": "2026-12-01T17:42:11-06:00",
   "posts": [
+    {
+      "id": "da9bdbaa-b632-4318-a3fe-56db117ca039",
+      "kicker": "Hours apart in the Valley",
+      "title": "Two Rio Grande Valley mosques burned hours apart",
+      "category": "Texas",
+      "published_at": "2026-12-01T17:40:59-06:00",
+      "excerpt": "Two mosques in the Rio Grande Valley burned Monday night and Tuesday morning. The Edinburg mosque was left with only its brick walls standing, four hours after a Monday-night prayer service.",
+      "body": "[Two mosques in the Rio Grande Valley burned Monday night and Tuesday morning](https://context-corner.com/news/islamic-community-leader-talks-about-the-shock-and-horror-of-two-mosque-fires-in-rio-grande-valley/). The Edinburg mosque was left with only its brick walls standing, four hours after a Monday-night prayer service.",
+      "url": "https://context-corner.com/news/islamic-community-leader-talks-about-the-shock-and-horror-of-two-mosque-fires-in-rio-grande-valley/",
+      "icon": "🤠",
+      "image_url": "https://s.hdnux.com/photos/74/55/05/15913295/4/ratio16x9_480.jpg"
+    },
     {
       "id": "f0c168c6-3cc4-4fc7-84f1-6b2b7dd9e6d8",
       "kicker": "From alert to recovery",
@@ -193,18 +205,6 @@
       "url": "https://thefreebieguy.com/dollar-general-saturday-scenarios-list/",
       "icon": "🏷️",
       "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhg4ccTOixi8RVGuR770oF1HH2cMCk02Y1OWzkebeFrWfmGjKCj5qsEK5HGyezi1m7r6owDDLm1LmFnplkwP2sL6JA2YEVBt4hDbj8bdgoWoWzBP0TGIr4oVDhRmsOC5a16F5RVa7EqXvU/s640/20191228_012314.png"
-    },
-    {
-      "id": "b6aa7595-6d14-44b8-81e2-42bf645a3584",
-      "kicker": "Built lean, on purpose",
-      "title": "Skeeto releases Prospero, a native C++ coding harness",
-      "category": "AI / Technology",
-      "published_at": "2026-11-28T17:39:00-06:00",
-      "excerpt": "Published Nov 28, 2026, 5:39 PM: Prospero ships as a single executable for Windows, macOS, and Linux, and needs no daemon or server to run. Its author claims it uses around two orders of magnitude…",
-      "body": "Published Nov 28, 2026, 5:39 PM: [Prospero](https://aiweekly.co/alerts/skeeto-releases-prospero-a-native-c-coding-harness-for-llms) ships as a single executable for Windows, macOS, and Linux, and needs no daemon or server to run. Its author claims it uses around two orders of magnitude fewer resources than other harnesses, without publishing benchmarks to back that up.",
-      "url": "https://aiweekly.co/alerts/skeeto-releases-prospero-a-native-c-coding-harness-for-llms",
-      "icon": "🤖",
-      "image_url": "https://nullprogram.com/img/prospero/screenshot-dark.png"
     }
   ]
 }
