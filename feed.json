@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T09:41:03-06:00",
+  "generated_at": "2026-12-02T10:12:10-06:00",
   "posts": [
+    {
+      "id": "9aa8812d-dba9-43e3-b1d9-d0aaddedc885",
+      "kicker": "Race day, on sale",
+      "title": "Nike Vaporfly 4 is 19% off at Nike",
+      "category": "Fitness / Running",
+      "published_at": "2026-12-02T10:41:00-06:00",
+      "excerpt": "Published Dec 2, 2026, 10:41 AM: Nike lists the Vaporfly 4 at 19% off. The shoe pairs ZoomX foam with a full-length carbon Flyplate for a lighter, more propulsive race-day ride.",
+      "body": "Published Dec 2, 2026, 10:41 AM: [Nike lists the Vaporfly 4 at 19% off](https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/IM8203-400). The shoe pairs ZoomX foam with a full-length carbon Flyplate for a lighter, more propulsive race-day ride.",
+      "url": "https://www.nike.com/t/vaporfly-4-mens-road-racing-shoes-HK05JWOf/IM8203-400",
+      "icon": "🏷️",
+      "image_url": "https://www.nike.com.br/nav/modelos/airmaxdn8/modelos/vaporfly/tamanho/355/tamanho/37?scoringProfile=scoreByRanking&multiFilters=True"
+    },
     {
       "id": "28115661-4193-4a57-9f5d-2321869eb99c",
       "kicker": "A free rival to Claude",
