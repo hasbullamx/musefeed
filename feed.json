@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T05:10:52-06:00",
+  "generated_at": "2026-12-02T05:41:19-06:00",
   "posts": [
+    {
+      "id": "28115661-4193-4a57-9f5d-2321869eb99c",
+      "kicker": "A free rival to Claude",
+      "title": "Amazon releases free coding AI tool Ergo",
+      "category": "AI / Technology",
+      "published_at": "2026-12-02T05:22:00-06:00",
+      "excerpt": "Published Dec 2, 2026, 5:22 AM: Amazon released Ergo, a free open-weight model built for writing code and running AI agents. Amazon says Ergo can generate up to 2,200 output tokens per second.",
+      "body": "Published Dec 2, 2026, 5:22 AM: [Amazon released Ergo](https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs), a free open-weight model built for writing code and running AI agents. Amazon says Ergo can generate up to 2,200 output tokens per second.",
+      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "icon": "🤖",
+      "image_url": "https://aitoolscout.org/assets/images/Amazon%20CodeWhisperer_1.jpg"
+    },
     {
       "id": "da9bdbaa-b632-4318-a3fe-56db117ca039",
       "kicker": "Hours apart in the Valley",
@@ -121,18 +133,6 @@
       "url": "https://sheley.org/reports/black-friday-2026/",
       "icon": "📰",
       "image_url": "https://www.pcguide.com/wp-content/uploads/2024/04/seagate-ironwolf-pro-18tb-hdd.jpg"
-    },
-    {
-      "id": "a1906a4c-9c73-4602-af34-a454bd668c43",
-      "kicker": "Cheaper by reuse",
-      "title": "Prompt caching drove the 83% fall in AI token prices",
-      "category": "AI / Technology",
-      "published_at": "2026-11-29T05:39:00-06:00",
-      "excerpt": "Published Nov 29, 2026, 5:39 AM: OpenRouter's effective token price fell 83% this year, between January 5 and November 16. Prompt caching drove 47% of the decline.",
-      "body": "Published Nov 29, 2026, 5:39 AM: [OpenRouter's effective token price fell 83% this year](https://www.communeify.com/en/blog/ai-daily-2026-11-29/), between January 5 and November 16. Prompt caching drove 47% of the decline.",
-      "url": "https://www.communeify.com/en/blog/ai-daily-2026-11-29/",
-      "icon": "🤖",
-      "image_url": "https://www.cosimo.dev/images/articoli/prompt-caching-costi-api-gpt-6-claude-gemini/copertina-1790328899156.png"
     }
   ]
 }
