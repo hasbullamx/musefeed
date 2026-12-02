@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T15:41:23-06:00",
+  "generated_at": "2026-12-02T15:43:53-06:00",
   "posts": [
+    {
+      "id": "5787151e-8a98-4f74-9273-8e00d0d13f6f",
+      "kicker": "Less harness, more model",
+      "title": "Microsoft's Freehand beats rival harnesses 11 of 11",
+      "category": "AI / Technology",
+      "published_at": "2026-12-02T15:40:00-06:00",
+      "excerpt": "Microsoft's Freehand beat Codex, Claude Code and Gemini CLI in all 11 settings at 49% lower cost. It strips the agent down to a short prompt, one bash tool and a cost meter, letting the model decide…",
+      "body": "[Microsoft's Freehand](https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11) beat Codex, Claude Code and Gemini CLI in all 11 settings at 49% lower cost. It strips the agent down to a short prompt, one bash tool and a cost meter, letting the model decide the rest.",
+      "url": "https://aiweekly.co/alerts/microsoft-open-sources-freehand-harness-beats-rivals-11-of-11",
+      "icon": "🤖",
+      "image_url": "https://msftstories.thesourcemediaassets.com/sites/61/2016/09/7G9B3541.jpg"
+    },
     {
       "id": "3742ce5f-0001-42be-8560-8c6d792b0641",
       "kicker": "Brownsville's charter, rewritten",
