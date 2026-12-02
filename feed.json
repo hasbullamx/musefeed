@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T21:41:34-06:00",
+  "generated_at": "2026-12-01T22:11:13-06:00",
   "posts": [
     {
       "id": "da9bdbaa-b632-4318-a3fe-56db117ca039",
@@ -169,18 +169,6 @@
       "url": "https://jobs.broadbandnation.org/job/521886/meta-installer-program/",
       "icon": "📰",
       "image_url": "https://datacenters.atmeta.com/wp-content/uploads/2026/04/nha-huntsville-al-noram-dcinterior-21-photo-04.jpg?w=683"
-    },
-    {
-      "id": "8c564311-1654-49e9-87f2-3eb338adb4bd",
-      "kicker": "The one real drop",
-      "title": "Only storage actually fell this Black Friday",
-      "category": "PC Hardware",
-      "published_at": "2026-11-28T21:42:49-06:00",
-      "excerpt": "Published Nov 28, 2026, 9:40 PM: Sheley's Black Friday tracker found only hard drives and SSDs showed a real drop among the seven homelab categories it followed. GPUs were about the same.",
-      "body": "Published Nov 28, 2026, 9:40 PM: [Sheley's Black Friday tracker](https://sheley.org/reports/black-friday-2026/) found only hard drives and SSDs showed a real drop among the seven homelab categories it followed. GPUs were about the same.",
-      "url": "https://sheley.org/reports/black-friday-2026/",
-      "icon": "📰",
-      "image_url": "https://www.iclarified.com/images/news/73507/73507/73507-640.jpg"
     }
   ]
 }
