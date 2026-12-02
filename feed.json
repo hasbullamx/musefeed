@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T17:11:10-06:00",
+  "generated_at": "2026-12-02T17:41:28-06:00",
   "posts": [
+    {
+      "id": "a2bdc321-4f26-47a1-9d8f-eeff774c66f3",
+      "kicker": "Thursday pickup, then race day",
+      "title": "Brownsville marathon packet pickup is Thursday, December 10",
+      "category": "Fitness / Running",
+      "published_at": "2026-12-02T16:41:00-06:00",
+      "excerpt": "Packet pickup for the Brownsville Chief of Police Marathon runs Thursday, December 10, from 5 to 8 PM at the Brownsville Event Center. The half marathon starts at 6:30 AM Sunday, December 13, at 301…",
+      "body": "[Packet pickup for the Brownsville Chief of Police Marathon](https://www.athleteguild.com/event/brownsville-tx/2026-brownsville-chief-of-police-marathon) runs Thursday, December 10, from 5 to 8 PM at the Brownsville Event Center. The half marathon starts at 6:30 AM Sunday, December 13, at 301 Mexico Blvd.",
+      "url": "https://www.athleteguild.com/event/brownsville-tx/2026-brownsville-chief-of-police-marathon",
+      "icon": "🏈",
+      "image_url": "https://d2mkojm4rk40ta.cloudfront.net/us-east-1-src/prod/clientUploads/2026-09/03/1/78263/a8c89ea0-e1da-472b-82c6-848e269fbca8-bQMAtx.avif"
+    },
     {
       "id": "5787151e-8a98-4f74-9273-8e00d0d13f6f",
       "kicker": "Less harness, more model",
