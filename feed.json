@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T11:12:30-06:00",
+  "generated_at": "2026-12-02T11:41:30-06:00",
   "posts": [
+    {
+      "id": "286bcb31-95a5-4624-8aed-c37b951334d2",
+      "kicker": "Broad use, shallow impact",
+      "title": "Bipartisan task force releases AI future-of-work report",
+      "category": "AI / Technology",
+      "published_at": "2026-12-02T11:39:00-06:00",
+      "excerpt": "A bipartisan task force released its final report on AI and the future of work today. It found adoption is broad but shallow, with generative AI assisting only 6.3% of work hours.",
+      "body": "A bipartisan task force [released its final report on AI and the future of work](https://www.prnewswire.com/news-releases/bipartisan-task-force-releases-final-report-on-ai-and-the-future-of-work-urging-cross-sector-action-within-24-months-302955632.html) today. It found adoption is broad but shallow, with generative AI assisting only 6.3% of work hours.",
+      "url": "https://www.prnewswire.com/news-releases/bipartisan-task-force-releases-final-report-on-ai-and-the-future-of-work-urging-cross-sector-action-within-24-months-302955632.html",
+      "icon": "🤖",
+      "image_url": "https://i.comentr.com/425LC5YvAJ3gE4p1U2m4sLAYBt4_tal.jpg"
+    },
     {
       "id": "9aa8812d-dba9-43e3-b1d9-d0aaddedc885",
       "kicker": "Race day, on sale",
