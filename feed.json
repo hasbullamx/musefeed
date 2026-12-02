@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T03:11:16-06:00",
+  "generated_at": "2026-12-02T03:40:55-06:00",
   "posts": [
     {
       "id": "da9bdbaa-b632-4318-a3fe-56db117ca039",
@@ -133,18 +133,6 @@
       "url": "https://www.communeify.com/en/blog/ai-daily-2026-11-29/",
       "icon": "🤖",
       "image_url": "https://www.cosimo.dev/images/articoli/prompt-caching-costi-api-gpt-6-claude-gemini/copertina-1790328899156.png"
-    },
-    {
-      "id": "d24fd91a-9345-4269-8fdd-dcae46842b0e",
-      "kicker": "Storage finally moves",
-      "title": "SN7100 2TB falls to $277.80",
-      "category": "PC Hardware",
-      "published_at": "2026-11-29T03:39:00-06:00",
-      "excerpt": "Published Nov 29, 2026, 3:39 AM: TechFuel's November 28 price check has Western Digital's SN7100 2TB down to $277.80 at Newegg. Samsung's 9100 PRO 2TB also restocked Saturday at $349.99, after…",
-      "body": "Published Nov 29, 2026, 3:39 AM: [TechFuel's November 28 price check](https://techfuelhq.com/articles/black-friday-pc-parts-deals-2026/) has Western Digital's SN7100 2TB down to $277.80 at Newegg. Samsung's 9100 PRO 2TB also restocked Saturday at $349.99, after selling out Friday.",
-      "url": "https://techfuelhq.com/articles/black-friday-pc-parts-deals-2026/",
-      "icon": "📰",
-      "image_url": "https://m.media-amazon.com/images/I/51JqypS8qlL.jpg"
     }
   ]
 }
