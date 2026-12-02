@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T13:11:49-06:00",
+  "generated_at": "2026-12-02T13:41:23-06:00",
   "posts": [
+    {
+      "id": "3742ce5f-0001-42be-8560-8c6d792b0641",
+      "kicker": "Brownsville's charter, rewritten",
+      "title": "Brownsville approves 15 charter amendments",
+      "category": "Texas",
+      "published_at": "2026-12-02T13:39:00-06:00",
+      "excerpt": "Brownsville's City Commission canvassed the 15 voter-approved charter amendments on December 1 under Ordinance 2026-1834. The Brownsville First Jobs and Contracts Policy in the package encourages…",
+      "body": "Brownsville's City Commission [canvassed the 15 voter-approved charter amendments](https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3659) on December 1 under Ordinance 2026-1834. The Brownsville First Jobs and Contracts Policy in the package encourages good-faith efforts to hire locally and expands contracting opportunities for small and local businesses.",
+      "url": "https://www.brownsvilletx.gov/m/newsflash/Home/Detail/3659",
+      "icon": "🤠",
+      "image_url": "https://www.brownsvilletx.gov/ImageRepository/Document?documentID=18486"
+    },
     {
       "id": "286bcb31-95a5-4624-8aed-c37b951334d2",
       "kicker": "Broad use, shallow impact",
