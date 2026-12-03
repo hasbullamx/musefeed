@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T13:11:39-06:00",
+  "generated_at": "2026-12-03T13:41:22-06:00",
   "posts": [
+    {
+      "id": "5750bebd-423d-4e5a-960d-fe986e6a1bdb",
+      "kicker": "The sale that wasn't",
+      "title": "GPU prices rose after Black Friday, not fell",
+      "category": "PC Hardware",
+      "published_at": "2026-12-03T13:17:00-06:00",
+      "excerpt": "ComputingForGeeks found GPU prices on Amazon did not come down for Black Friday, with the median current card costing 6.5% more than on November 11. None of the 15 current cards sat at or under its…",
+      "body": "[ComputingForGeeks](https://computingforgeeks.com/gpu-prices/) found GPU prices on Amazon did not come down for Black Friday, with the median current card costing 6.5% more than on November 11. None of the 15 current cards sat at or under its good Black Friday price on December 3.",
+      "url": "https://computingforgeeks.com/gpu-prices/",
+      "icon": "🏷️",
+      "image_url": "https://xfixit.com/wp-content/uploads/2026/08/gpu-price-increase-august-2026-KJ7SQj-1024x683.jpg"
+    },
     {
       "id": "64e79909-4e06-456a-b90d-45d7807ad5b4",
       "kicker": "Hold the update",
@@ -193,18 +205,6 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412098/0/en/nifty-launches-ai-agent-hub-and-account-free-client-portals-for-its-project-management-platform.html",
       "icon": "🤖",
       "image_url": "https://storage.googleapis.com/revex-communities-production/VTNgKknUdjl3HuJtqKvZ/groups/2b650623-6a22-4007-a727-b65628b94b02"
-    },
-    {
-      "id": "83be1b95-fba0-4e81-9e32-10982dc2ec25",
-      "kicker": "First person, finally",
-      "title": "GTA 6 jailbreak patch adds first-person mode and 40 FPS",
-      "category": "PS5 Jailbreak",
-      "published_at": "2026-11-30T13:40:00-06:00",
-      "excerpt": "Published Nov 30, 2026, 1:40 PM: VI-Patch v1.5 switches GTA 6 to first-person with R3 + D-pad Right. It only runs on consoles on firmware 11.60 through 13.60, targeting game build 01.002.001.",
-      "body": "Published Nov 30, 2026, 1:40 PM: [VI-Patch v1.5](https://retrobroker.com/en-US/us/blog/gta-6-jailbroken-ps5-mods-performance) switches GTA 6 to first-person with R3 + D-pad Right. It only runs on consoles on firmware 11.60 through 13.60, targeting game build 01.002.001.",
-      "url": "https://retrobroker.com/en-US/us/blog/gta-6-jailbroken-ps5-mods-performance",
-      "icon": "🎮",
-      "image_url": "https://retrobroker.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fretrobroker%2Fblog%2Fgame_gta_6_vice_city_01_789020bed2%2Fgame_gta_6_vice_city_01_789020bed2.jpg&w=3840&q=75"
     }
   ]
 }
