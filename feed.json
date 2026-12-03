@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T17:11:29-06:00",
+  "generated_at": "2026-12-03T17:41:33-06:00",
   "posts": [
+    {
+      "id": "60fac92d-f005-45d1-80dc-e494bcac3e84",
+      "kicker": "Built by the annoyed",
+      "title": "Deepinder Goyal launches Ether after 5,000 internal apps",
+      "category": "AI / Technology",
+      "published_at": "2026-12-03T17:39:00-06:00",
+      "excerpt": "Ether lets employees with no technical background build apps, workflows and AI agents without coding. Inside Eternal, a finance team's app replaced its month-end closing software, saving $200,000 a…",
+      "body": "[Ether](https://upstox.com/news/business-news/latest-updates/zomato-founder-deepinder-goyal-announces-enterprise-ai-platform-ether-says-5-000-apps-built-internally/article-204380/) lets employees with no technical background build apps, workflows and AI agents without coding. Inside Eternal, a finance team's app replaced its month-end closing software, saving $200,000 a year.",
+      "url": "https://upstox.com/news/business-news/latest-updates/zomato-founder-deepinder-goyal-announces-enterprise-ai-platform-ether-says-5-000-apps-built-internally/article-204380/",
+      "icon": "🤖",
+      "image_url": "https://img.etimg.com/thumb/msid-84198099,width-1200,height-630,imgsize-572331,overlay-ettech/articleshow.jpg"
+    },
     {
       "id": "0c0df18b-7f78-4889-9faa-a37e9761e7dd",
       "kicker": "The city's next list",
@@ -205,18 +217,6 @@
       "url": "https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021",
       "icon": "🤠",
       "image_url": "https://robotsatlas.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fjedjeeny%2Fproduction%2F841ed9f9deb79f396040751ec7f6bebd5dd9c094-2304x1296.png%3Fw%3D1200%26fit%3Dmax%26auto%3Dformat&w=828&q=75&dpl=dpl_Amt1jwZSVBfTouxX8m6Ue5MgqfKY"
-    },
-    {
-      "id": "b7ad31e2-144c-43b4-ac57-2705b859bfab",
-      "kicker": "Brownsville's record water pledge",
-      "title": "SpaceX commits $220 million to expand Brownsville water infrastructure",
-      "category": "Texas",
-      "published_at": "2026-11-30T17:40:00-06:00",
-      "excerpt": "Published Nov 30, 2026, 5:40 PM: SpaceX's $220 million commitment will add 20 million gallons of daily water capacity for Brownsville and Cameron County. The company says the work would otherwise…",
-      "body": "Published Nov 30, 2026, 5:40 PM: [SpaceX's $220 million commitment](https://texasborderbusiness.com/spacex-commits-220-million-to-expand-brownsville-water-infrastructure/) will add 20 million gallons of daily water capacity for Brownsville and Cameron County. The company says the work would otherwise have cost local customers more than $370 million over 25 years.",
-      "url": "https://texasborderbusiness.com/spacex-commits-220-million-to-expand-brownsville-water-infrastructure/",
-      "icon": "🤠",
-      "image_url": "https://www.rgvbusinessjournal.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-30-at-12.41.28-AM-1024x768.jpeg"
     }
   ]
 }
