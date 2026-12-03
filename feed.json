@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T12:11:32-06:00",
+  "generated_at": "2026-12-03T12:41:47-06:00",
   "posts": [
+    {
+      "id": "64e79909-4e06-456a-b90d-45d7807ad5b4",
+      "kicker": "Hold the update",
+      "title": "Sony updates PS5 firmware for the fourth time in six weeks",
+      "category": "Gaming",
+      "published_at": "2026-12-03T12:18:00-06:00",
+      "excerpt": "Sony rolled out PS5 firmware 26.08-14.40.00 today, with patch notes listing only security fixes and performance and stability improvements. A hacker known as Jordy warned last week not to update past…",
+      "body": "[Sony rolled out PS5 firmware 26.08-14.40.00](https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/) today, with patch notes listing only security fixes and performance and stability improvements. A hacker known as Jordy warned last week not to update past 14.23 if you want to jailbreak your console.",
+      "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+      "icon": "🎮",
+      "image_url": "https://static.tweaktown.com/news/7/6/76287_1_new-ps5-firmware-update-didnt-fix-black-ops-cold-war-download-glitch.jpg"
+    },
     {
       "id": "7233a1c2-c903-4f1b-94e3-fb17c694caba",
       "kicker": "From site to campaign",
