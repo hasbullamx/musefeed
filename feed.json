@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T11:11:21-06:00",
+  "generated_at": "2026-12-03T11:41:25-06:00",
   "posts": [
     {
       "id": "7233a1c2-c903-4f1b-94e3-fb17c694caba",
@@ -193,18 +193,6 @@
       "url": "https://retrobroker.com/en-US/us/blog/gta-6-jailbroken-ps5-mods-performance",
       "icon": "🎮",
       "image_url": "https://retrobroker.com/_next/image?url=https%3A%2F%2Fstorage.googleapis.com%2Fretrobroker%2Fblog%2Fgame_gta_6_vice_city_01_789020bed2%2Fgame_gta_6_vice_city_01_789020bed2.jpg&w=3840&q=75"
-    },
-    {
-      "id": "f8ce7070-26b1-426b-a396-6be487b41929",
-      "kicker": "Beds near the border",
-      "title": "$280 million ORR residential-care funding closes December 29",
-      "category": "ORR / UAC",
-      "published_at": "2026-11-30T11:40:00-06:00",
-      "excerpt": "Published Nov 30, 2026, 11:40 AM: ORR's $280 million residential-services funding closes December 29, 2026. ORR is particularly interested in projects adding residential beds and transitional foster…",
-      "body": "Published Nov 30, 2026, 11:40 AM: [ORR's $280 million residential-services funding](https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9) closes December 29, 2026. ORR is particularly interested in projects adding residential beds and transitional foster care near the U.S. southern border with Mexico.",
-      "url": "https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9",
-      "icon": "📰",
-      "image_url": "https://particle.news/cdn-cgi/image/onerror=redirect,width=640,height=640,format=webp/https://storage.googleapis.com/uploads.mongoosehq.com/url/media/19015298/9ea23400c6f33290f43ba1e56a3bc2c80a05ade60584497665e6acdf57a32cbf"
     }
   ]
 }
