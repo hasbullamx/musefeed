@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T23:41:21-06:00",
+  "generated_at": "2026-12-03T23:43:30-06:00",
   "posts": [
+    {
+      "id": "81c2d6a4-5e03-4240-9bf0-0b1aaa4d9e28",
+      "kicker": "A contract under scrutiny",
+      "title": "House Democrats demand answers on $244M Our Rescue contract",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-03T23:39:00-06:00",
+      "excerpt": "Raskin and Jayapal sent three letters on December 3 demanding the full Our Rescue contract and the records showing how HHS vetted the award. HHS had ended its longtime legal-services contract in…",
+      "body": "Raskin and Jayapal [sent three letters on December 3](http://democrats-judiciary.house.gov/media-center/press-releases/ranking-members-raskin-and-jayapal-demand-answers-on-record-ice-detention-deaths-recklessly-negligent-agent-hiring-and-shady-244-million-no-bid-contract-to-trump-connected-group-with-no-experience-providing-legal-services-to) demanding the full Our Rescue contract and the records showing how HHS vetted the award. HHS had ended its longtime legal-services contract in July, leaving more than 20,000 children navigating immigration court without lawyers.",
+      "url": "http://democrats-judiciary.house.gov/media-center/press-releases/ranking-members-raskin-and-jayapal-demand-answers-on-record-ice-detention-deaths-recklessly-negligent-agent-hiring-and-shady-244-million-no-bid-contract-to-trump-connected-group-with-no-experience-providing-legal-services-to",
+      "icon": "📰",
+      "image_url": "https://s.hdnux.com/photos/01/31/17/51/23394911/3/640x0.webp"
+    },
     {
       "id": "20ebf6b9-038f-437f-9ce3-9001ea0f1b5b",
       "kicker": "Eight months in eight days",
