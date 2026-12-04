@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:11:14-06:00",
+  "generated_at": "2026-12-04T05:41:32-06:00",
   "posts": [
+    {
+      "id": "f37672b7-bb4f-428e-bbc5-6c7ec4c9dc06",
+      "kicker": "A city of its own",
+      "title": "SpaceX got its own city, Brownsville let the site go",
+      "category": "Texas",
+      "published_at": "2026-12-04T05:39:00-06:00",
+      "excerpt": "The Starbase City Commission will consider a property tax abatement and related economic development agreement for SpaceX at its December 9 meeting. Brownsville released the site to Starbase this…",
+      "body": "The Starbase City Commission [will consider a property tax abatement](https://gogov.com/spacex-got-its-own-city-brownsville-let-the-site-go/) and related economic development agreement for SpaceX at its December 9 meeting. Brownsville released the site to Starbase this summer, placing the $24 billion project outside the city's data-center pause.",
+      "url": "https://gogov.com/spacex-got-its-own-city-brownsville-let-the-site-go/",
+      "icon": "🤠",
+      "image_url": "https://assets.change.org/photos/3/oj/tj/MtOjtjVcWyZUIxP-1600x900-noPad.jpg?1746385371"
+    },
     {
       "id": "81c2d6a4-5e03-4240-9bf0-0b1aaa4d9e28",
       "kicker": "A contract under scrutiny",
