@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T17:41:27-06:00",
+  "generated_at": "2026-12-04T17:43:45-06:00",
   "posts": [
+    {
+      "id": "13999326-1be7-4fd6-9153-b5b1aa0c62aa",
+      "kicker": "After the funding ended",
+      "title": "ProBAR hotline took 150 calls in its first month",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-04T17:39:00-06:00",
+      "excerpt": "ProBAR's DORY hotline helped 65 children in its first month, with advice and counsel from experienced attorneys. More than 80 children arrived in regional ORR detention in the last month, many…",
+      "body": "[ProBAR's DORY hotline](https://legalnews.com/Home/Articles?DataId=1632512) helped 65 children in its first month, with advice and counsel from experienced attorneys. More than 80 children arrived in regional ORR detention in the last month, many without the legal orientation services required by law.",
+      "url": "https://legalnews.com/Home/Articles?DataId=1632512",
+      "icon": "📰",
+      "image_url": "https://www.abajournal.com/images/main_images/Probarhotline.jpg"
+    },
     {
       "id": "25a3fc55-e278-4c25-af00-4cf7676d30e0",
       "kicker": "ORR job hunt",
