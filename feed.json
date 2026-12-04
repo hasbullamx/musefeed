@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T21:11:20-06:00",
+  "generated_at": "2026-12-03T21:41:54-06:00",
   "posts": [
+    {
+      "id": "20ebf6b9-038f-437f-9ce3-9001ea0f1b5b",
+      "kicker": "Eight months in eight days",
+      "title": "Devin joins AWS Transform to modernize legacy software",
+      "category": "AI / Technology",
+      "published_at": "2026-12-03T21:39:00-06:00",
+      "excerpt": "Cognition's Devin in AWS Transform brings the AI software engineer directly into AWS Transform, where it takes modernized applications to production. At Mercedes-Benz, Devin analyzed more than…",
+      "body": "Cognition's [Devin in AWS Transform](https://markets.financialcontent.com/observernewsonline/article/bizwire-2026-12-3-cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale) brings the AI software engineer directly into AWS Transform, where it takes modernized applications to production. At Mercedes-Benz, Devin analyzed more than 200,000 lines of COBOL and finished work scoped at eight months in eight days.",
+      "url": "https://markets.financialcontent.com/observernewsonline/article/bizwire-2026-12-3-cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale",
+      "icon": "🤖",
+      "image_url": "https://media.licdn.com/dms/image/v2/D5612AQGMkRljlRM5XQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1733586776659?e=2147483647&v=beta&t=ZEmcTgIkYTZ_27qHaG5fpadCBDiEE7l8Gu23PHshBeY"
+    },
     {
       "id": "b9374f5b-c48b-4486-95d1-265f6e91a7ae",
       "kicker": "Saturday stack, ready to clip",
@@ -217,18 +229,6 @@
       "url": "https://aitech365.com/business-technology/cybersecurity/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/",
       "icon": "🤖",
       "image_url": "https://devops.com/wp-content/uploads/2026/06/Datadog3.jpg"
-    },
-    {
-      "id": "896b61d0-6b1e-4109-83dc-c8620cc7cb7e",
-      "kicker": "Power, named at last",
-      "title": "SpaceX to use Bloom fuel cells for Texas AI data center",
-      "category": "Texas",
-      "published_at": "2026-11-30T21:40:00-06:00",
-      "excerpt": "Published Nov 30, 2026, 9:40 PM: SpaceX plans about 4.3 gigawatts of Bloom Energy fuel cells for its Starbase AI data center, according to a November 13 Texas air-quality permit filing Bloomberg…",
-      "body": "Published Nov 30, 2026, 9:40 PM: [SpaceX plans about 4.3 gigawatts of Bloom Energy fuel cells](https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021) for its Starbase AI data center, according to a November 13 Texas air-quality permit filing Bloomberg obtained. The filing says the center would train an AI model for SpaceX's planned Starmind orbital data-center network.",
-      "url": "https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021",
-      "icon": "🤠",
-      "image_url": "https://robotsatlas.com/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fjedjeeny%2Fproduction%2F841ed9f9deb79f396040751ec7f6bebd5dd9c094-2304x1296.png%3Fw%3D1200%26fit%3Dmax%26auto%3Dformat&w=828&q=75&dpl=dpl_Amt1jwZSVBfTouxX8m6Ue5MgqfKY"
     }
   ]
 }
