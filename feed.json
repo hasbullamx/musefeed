@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T09:11:27-06:00",
+  "generated_at": "2026-12-04T09:41:19-06:00",
   "posts": [
     {
       "id": "25a3fc55-e278-4c25-af00-4cf7676d30e0",
@@ -253,18 +253,6 @@
       "url": "https://context-corner.com/news/islamic-community-leader-talks-about-the-shock-and-horror-of-two-mosque-fires-in-rio-grande-valley/",
       "icon": "🤠",
       "image_url": "https://s.hdnux.com/photos/74/55/05/15913295/4/ratio16x9_480.jpg"
-    },
-    {
-      "id": "f0c168c6-3cc4-4fc7-84f1-6b2b7dd9e6d8",
-      "kicker": "From alert to recovery",
-      "title": "Datadog introduces Bits AI and AI Control Plane",
-      "category": "AI / Technology",
-      "published_at": "2026-12-01T09:15:00-06:00",
-      "excerpt": "Published Dec 1, 2026, 9:15 AM: Datadog introduced Bits AI and AI Control Plane for autonomous operations today. Datadog says an average Bits investigation is now 10x cheaper running on Scout 1.0.",
-      "body": "Published Dec 1, 2026, 9:15 AM: [Datadog introduced Bits AI and AI Control Plane](https://aitech365.com/business-technology/cybersecurity/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/) for autonomous operations today. Datadog says an average Bits investigation is now 10x cheaper running on Scout 1.0.",
-      "url": "https://aitech365.com/business-technology/cybersecurity/datadog-makes-operations-fully-autonomous-with-new-bits-ai-capabilities-and-ai-control-plane/",
-      "icon": "🤖",
-      "image_url": "https://devops.com/wp-content/uploads/2026/06/Datadog3.jpg"
     }
   ]
 }
