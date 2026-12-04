@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T05:41:32-06:00",
+  "generated_at": "2026-12-04T06:12:07-06:00",
   "posts": [
+    {
+      "id": "25a3fc55-e278-4c25-af00-4cf7676d30e0",
+      "kicker": "ORR job hunt",
+      "title": "Investigative Specialist opens for sponsor vetting",
+      "category": "Federal Careers",
+      "published_at": "2026-12-04T06:03:00-06:00",
+      "excerpt": "The new Investigative Specialist post is Washington, DC-based, with no remote or telework stated. The USAJOBS posting centers on screening and vetting prospective sponsors and household members for…",
+      "body": "The new Investigative Specialist post is Washington, DC-based, with no remote or telework stated. The [USAJOBS posting](https://www.usajobs.gov/job/894914500) centers on screening and vetting prospective sponsors and household members for unaccompanied children.",
+      "url": "https://www.usajobs.gov/job/894914500",
+      "icon": "📰",
+      "image_url": "https://investclearly.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ffind%2520a%2520trustworthy%2520sponsor%3Fprefix%3Dmedia&w=640&q=100"
+    },
     {
       "id": "f37672b7-bb4f-428e-bbc5-6c7ec4c9dc06",
       "kicker": "A city of its own",
