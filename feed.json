@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T05:11:09-06:00",
+  "generated_at": "2026-12-05T05:41:07-06:00",
   "posts": [
     {
       "id": "13999326-1be7-4fd6-9153-b5b1aa0c62aa",
@@ -241,18 +241,6 @@
       "url": "https://www.unilad.com/technology/gta-6-mod-replace-lucia-vicki-749303-20261202",
       "icon": "🎮",
       "image_url": "https://files.libertycity.net/download/gta5_masks/thumbs/2024-01/lucia-from-gta-6-casual-outfit_1706660059_457154.webp"
-    },
-    {
-      "id": "28115661-4193-4a57-9f5d-2321869eb99c",
-      "kicker": "A free rival to Claude",
-      "title": "Amazon releases free coding AI tool Ergo",
-      "category": "AI / Technology",
-      "published_at": "2026-12-02T05:22:00-06:00",
-      "excerpt": "Published Dec 2, 2026, 5:22 AM: Amazon released Ergo, a free open-weight model built for writing code and running AI agents. Amazon says Ergo can generate up to 2,200 output tokens per second.",
-      "body": "Published Dec 2, 2026, 5:22 AM: [Amazon released Ergo](https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs), a free open-weight model built for writing code and running AI agents. Amazon says Ergo can generate up to 2,200 output tokens per second.",
-      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-      "icon": "🤖",
-      "image_url": "https://aitoolscout.org/assets/images/Amazon%20CodeWhisperer_1.jpg"
     }
   ]
 }
