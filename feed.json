@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T12:11:51-06:00",
+  "generated_at": "2026-12-06T12:41:21-06:00",
   "posts": [
     {
       "id": "fd7e3a74-72a4-456c-b548-2d395f095587",
@@ -145,18 +145,6 @@
       "url": "https://computingforgeeks.com/gpu-prices/",
       "icon": "🏷️",
       "image_url": "https://xfixit.com/wp-content/uploads/2026/08/gpu-price-increase-august-2026-KJ7SQj-1024x683.jpg"
-    },
-    {
-      "id": "64e79909-4e06-456a-b90d-45d7807ad5b4",
-      "kicker": "Hold the update",
-      "title": "Sony updates PS5 firmware for the fourth time in six weeks",
-      "category": "Gaming",
-      "published_at": "2026-12-03T12:18:00-06:00",
-      "excerpt": "Sony rolled out PS5 firmware 26.08-14.40.00 today, with patch notes listing only security fixes and performance and stability improvements. A hacker known as Jordy warned last week not to update past…",
-      "body": "[Sony rolled out PS5 firmware 26.08-14.40.00](https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/) today, with patch notes listing only security fixes and performance and stability improvements. A hacker known as Jordy warned last week not to update past 14.23 if you want to jailbreak your console.",
-      "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
-      "icon": "🎮",
-      "image_url": "https://static.tweaktown.com/news/7/6/76287_1_new-ps5-firmware-update-didnt-fix-black-ops-cold-war-download-glitch.jpg"
     }
   ]
 }
