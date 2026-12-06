@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T08:42:19-06:00",
+  "generated_at": "2026-12-06T09:11:30-06:00",
   "posts": [
     {
       "id": "fd7e3a74-72a4-456c-b548-2d395f095587",
@@ -157,18 +157,6 @@
       "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
       "icon": "🎮",
       "image_url": "https://static.tweaktown.com/news/7/6/76287_1_new-ps5-firmware-update-didnt-fix-black-ops-cold-war-download-glitch.jpg"
-    },
-    {
-      "id": "7233a1c2-c903-4f1b-94e3-fb17c694caba",
-      "kicker": "From site to campaign",
-      "title": "Emergent launches AI-run Google Ads for its builders",
-      "category": "AI / Technology",
-      "published_at": "2026-12-03T09:05:00-06:00",
-      "excerpt": "Emergent launched Ads Agent today, a tool that creates, launches and optimizes Google Ads for websites and web apps built on Emergent. Eligible new advertisers who spend $500 on their first campaign…",
-      "body": "[Emergent launched Ads Agent](https://markets.financialcontent.com/stocks/article/bizwire-2026-12-3-emergent-and-google-bring-ai-run-ad-campaigns-to-the-businesses-built-on-emergent) today, a tool that creates, launches and optimizes Google Ads for websites and web apps built on Emergent. Eligible new advertisers who spend $500 on their first campaign through Emergent receive $500 in Google Ads credit from Google.",
-      "url": "https://markets.financialcontent.com/stocks/article/bizwire-2026-12-3-emergent-and-google-bring-ai-run-ad-campaigns-to-the-businesses-built-on-emergent",
-      "icon": "🤖",
-      "image_url": "https://mycisixpwfbujadhezrz.supabase.co/storage/v1/object/public/ai-runs-public-ads/assets/a33b4783960f01fb675dfd04f55f8caf5df6ccd4fd7ac9d2a630d6c013776487.webp"
     }
   ]
 }
