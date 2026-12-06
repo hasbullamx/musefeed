@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T05:12:32-06:00",
+  "generated_at": "2026-12-06T05:41:18-06:00",
   "posts": [
+    {
+      "id": "fd7e3a74-72a4-456c-b548-2d395f095587",
+      "kicker": "Back on the table",
+      "title": "Texas parks revive sale of Boca Chica parkland to SpaceX",
+      "category": "Texas Regional",
+      "published_at": "2026-12-06T05:39:00-06:00",
+      "excerpt": "Texas parks commissioners will meet behind closed doors December 11 to start the public-notice process for selling 1,300 acres in Cameron County to SpaceX. The agency says no vote will be taken,…",
+      "body": "[Texas parks commissioners](https://www.kwbu.org/news-from-across-texas/2026-12-04/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex) will meet behind closed doors December 11 to start the public-notice process for selling 1,300 acres in Cameron County to SpaceX. The agency says no vote will be taken, despite Gov.-elect Gina Hinojosa's request to hold off during her transition.",
+      "url": "https://www.kwbu.org/news-from-across-texas/2026-12-04/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex",
+      "icon": "🤠",
+      "image_url": "https://jabberwocking.com/wp-content/uploads/2024/10/blog_boca_chica_starbase.jpg"
+    },
     {
       "id": "19013a8e-96e3-4167-bf9b-0615febfe981",
       "kicker": "No code, just describe it",
