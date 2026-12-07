@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T23:11:35-06:00",
+  "generated_at": "2026-12-06T23:41:35-06:00",
   "posts": [
+    {
+      "id": "3abdb693-6460-47cb-b357-c63daf52354f",
+      "kicker": "Storms on the course",
+      "title": "Thunderstorms due on marathon day",
+      "category": "Fitness / Running",
+      "published_at": "2026-12-06T22:41:00-06:00",
+      "excerpt": "Brownsville's Dec 13 forecast now puts rain at a 50% chance, with thunderstorms expected in the afternoon. Scattered storms continue into the night, so the wet weather outlasts the afternoon.",
+      "body": "[Brownsville's Dec 13 forecast](https://weather.com/us/tx/city/brownsville/tenday) now puts rain at a 50% chance, with thunderstorms expected in the afternoon. Scattered storms continue into the night, so the wet weather outlasts the afternoon.",
+      "url": "https://weather.com/us/tx/city/brownsville/tenday",
+      "icon": "🏈",
+      "image_url": "https://media.deepnewz.com/images/easter-weekend-weather-severe-storms-north-texas-sunny-skies-washington-d-c-87a95256/623c6dd77e92efb39ebb2f827f764daed22c3d53448d5d78027de28171b02c7f.jpeg"
+    },
     {
       "id": "3f1bf627-1d02-49ff-91f3-1446fe0a2033",
       "kicker": "A split in GPUs",
@@ -97,18 +109,6 @@
       "url": "https://gogov.com/spacex-got-its-own-city-brownsville-let-the-site-go/",
       "icon": "🤠",
       "image_url": "https://assets.change.org/photos/3/oj/tj/MtOjtjVcWyZUIxP-1600x900-noPad.jpg?1746385371"
-    },
-    {
-      "id": "81c2d6a4-5e03-4240-9bf0-0b1aaa4d9e28",
-      "kicker": "A contract under scrutiny",
-      "title": "House Democrats demand answers on $244M Our Rescue contract",
-      "category": "ORR / UAC",
-      "published_at": "2026-12-03T23:39:00-06:00",
-      "excerpt": "Raskin and Jayapal sent three letters on December 3 demanding the full Our Rescue contract and the records showing how HHS vetted the award. HHS had ended its longtime legal-services contract in…",
-      "body": "Raskin and Jayapal [sent three letters on December 3](http://democrats-judiciary.house.gov/media-center/press-releases/ranking-members-raskin-and-jayapal-demand-answers-on-record-ice-detention-deaths-recklessly-negligent-agent-hiring-and-shady-244-million-no-bid-contract-to-trump-connected-group-with-no-experience-providing-legal-services-to) demanding the full Our Rescue contract and the records showing how HHS vetted the award. HHS had ended its longtime legal-services contract in July, leaving more than 20,000 children navigating immigration court without lawyers.",
-      "url": "http://democrats-judiciary.house.gov/media-center/press-releases/ranking-members-raskin-and-jayapal-demand-answers-on-record-ice-detention-deaths-recklessly-negligent-agent-hiring-and-shady-244-million-no-bid-contract-to-trump-connected-group-with-no-experience-providing-legal-services-to",
-      "icon": "📰",
-      "image_url": "https://s.hdnux.com/photos/01/31/17/51/23394911/3/640x0.webp"
     }
   ]
 }
