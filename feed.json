@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T21:11:44-06:00",
+  "generated_at": "2026-12-06T21:41:14-06:00",
   "posts": [
     {
       "id": "ba06032f-3321-4242-a995-bead3e26c265",
@@ -97,18 +97,6 @@
       "url": "http://democrats-judiciary.house.gov/media-center/press-releases/ranking-members-raskin-and-jayapal-demand-answers-on-record-ice-detention-deaths-recklessly-negligent-agent-hiring-and-shady-244-million-no-bid-contract-to-trump-connected-group-with-no-experience-providing-legal-services-to",
       "icon": "📰",
       "image_url": "https://s.hdnux.com/photos/01/31/17/51/23394911/3/640x0.webp"
-    },
-    {
-      "id": "20ebf6b9-038f-437f-9ce3-9001ea0f1b5b",
-      "kicker": "Eight months in eight days",
-      "title": "Devin joins AWS Transform to modernize legacy software",
-      "category": "AI / Technology",
-      "published_at": "2026-12-03T21:39:00-06:00",
-      "excerpt": "Cognition's Devin in AWS Transform brings the AI software engineer directly into AWS Transform, where it takes modernized applications to production. At Mercedes-Benz, Devin analyzed more than…",
-      "body": "Cognition's [Devin in AWS Transform](https://markets.financialcontent.com/observernewsonline/article/bizwire-2026-12-3-cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale) brings the AI software engineer directly into AWS Transform, where it takes modernized applications to production. At Mercedes-Benz, Devin analyzed more than 200,000 lines of COBOL and finished work scoped at eight months in eight days.",
-      "url": "https://markets.financialcontent.com/observernewsonline/article/bizwire-2026-12-3-cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale",
-      "icon": "🤖",
-      "image_url": "https://media.licdn.com/dms/image/v2/D5612AQGMkRljlRM5XQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1733586776659?e=2147483647&v=beta&t=ZEmcTgIkYTZ_27qHaG5fpadCBDiEE7l8Gu23PHshBeY"
     }
   ]
 }
