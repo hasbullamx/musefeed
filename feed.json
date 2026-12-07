@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T19:11:16-06:00",
+  "generated_at": "2026-12-06T19:41:29-06:00",
   "posts": [
+    {
+      "id": "ba06032f-3321-4242-a995-bead3e26c265",
+      "kicker": "For the big repos",
+      "title": "Mistral Vibe brings coding agents to chonky codebases",
+      "category": "AI / Technology",
+      "published_at": "2026-12-06T19:39:00-06:00",
+      "excerpt": "Mistral Vibe turns Le Chat into a coding agent for large, long-lived codebases. Pro costs $14.99 per month for all-day coding.",
+      "body": "[Mistral Vibe](https://genznewz.com/mistral-vibe-brings-coding-agents-to-chonky-codebases) turns Le Chat into a coding agent for large, long-lived codebases. Pro costs $14.99 per month for all-day coding.",
+      "url": "https://genznewz.com/mistral-vibe-brings-coding-agents-to-chonky-codebases",
+      "icon": "🤖",
+      "image_url": "https://pin.fontofweb.com/9159"
+    },
     {
       "id": "53e8729f-d98d-4ce4-91d0-c68b97e743e1",
       "kicker": "Facing court alone",
