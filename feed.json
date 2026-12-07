@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T05:11:06-06:00",
+  "generated_at": "2026-12-07T05:41:08-06:00",
   "posts": [
+    {
+      "id": "7afc33e6-a19a-4807-81df-70e62636f177",
+      "kicker": "Court was the way out",
+      "title": "Teen released from ORR custody after six months",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-07T05:39:00-06:00",
+      "excerpt": "ECBAWM won the release of a teenager ORR had held for over six months, after filing a habeas petition on November 12. Custody for unaccompanied children now averages six months, against 44 days from…",
+      "body": "[ECBAWM](https://ecbawm.com/news/ecbawm-secures-release-of-unaccompanied-immigrant-teen-from-unlawful-federal-custody/) won the release of a teenager ORR had held for over six months, after filing a habeas petition on November 12. Custody for unaccompanied children now averages six months, against 44 days from 2015 to 2024.",
+      "url": "https://ecbawm.com/news/ecbawm-secures-release-of-unaccompanied-immigrant-teen-from-unlawful-federal-custody/",
+      "icon": "📰",
+      "image_url": "https://particle.news/cdn-cgi/image/onerror=redirect,width=640,height=640,format=webp/https://storage.googleapis.com/uploads.mongoosehq.com/url/media/138990560/890ba3dd5de141d1a71c10fb77b98b3e71dded9679f66f5a6ffb941251e8c1be"
+    },
     {
       "id": "93eae644-0e7e-438a-8963-dd1925734cf5",
       "kicker": "Faster, still capped",
@@ -121,18 +133,6 @@
       "url": "https://www.usajobs.gov/job/894914500",
       "icon": "📰",
       "image_url": "https://investclearly.com/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Ffind%2520a%2520trustworthy%2520sponsor%3Fprefix%3Dmedia&w=640&q=100"
-    },
-    {
-      "id": "f37672b7-bb4f-428e-bbc5-6c7ec4c9dc06",
-      "kicker": "A city of its own",
-      "title": "SpaceX got its own city, Brownsville let the site go",
-      "category": "Texas",
-      "published_at": "2026-12-04T05:39:00-06:00",
-      "excerpt": "The Starbase City Commission will consider a property tax abatement and related economic development agreement for SpaceX at its December 9 meeting. Brownsville released the site to Starbase this…",
-      "body": "The Starbase City Commission [will consider a property tax abatement](https://gogov.com/spacex-got-its-own-city-brownsville-let-the-site-go/) and related economic development agreement for SpaceX at its December 9 meeting. Brownsville released the site to Starbase this summer, placing the $24 billion project outside the city's data-center pause.",
-      "url": "https://gogov.com/spacex-got-its-own-city-brownsville-let-the-site-go/",
-      "icon": "🤠",
-      "image_url": "https://assets.change.org/photos/3/oj/tj/MtOjtjVcWyZUIxP-1600x900-noPad.jpg?1746385371"
     }
   ]
 }
