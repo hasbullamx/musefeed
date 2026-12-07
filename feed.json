@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T01:11:08-06:00",
+  "generated_at": "2026-12-07T01:42:00-06:00",
   "posts": [
+    {
+      "id": "206dd731-b072-4eb3-8db9-6fbbd67fd48d",
+      "kicker": "The tag changes today",
+      "title": "Cursor is now Grok Build",
+      "category": "AI / Technology",
+      "published_at": "2026-12-07T01:39:00-06:00",
+      "excerpt": "From today, tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira to reach the coding agent. OpenAI models stay available under a December 2 agreement with SpaceX.",
+      "body": "From today, [tag @Build instead of @Cursor](https://www.vibecodingresources.com/guides/cursor-is-now-grok-build-what-to-do-before-december-7) in Slack, GitHub, Linear and Jira to reach the coding agent. OpenAI models stay available under a December 2 agreement with SpaceX.",
+      "url": "https://www.vibecodingresources.com/guides/cursor-is-now-grok-build-what-to-do-before-december-7",
+      "icon": "🤖",
+      "image_url": "https://storage.ghost.io/c/c0/29/c0291139-5530-4e42-8132-5ec5bf8e096f/content/images/2026/07/cursor-grok.jpg"
+    },
     {
       "id": "3abdb693-6460-47cb-b357-c63daf52354f",
       "kicker": "Storms on the course",
