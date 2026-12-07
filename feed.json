@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T03:11:08-06:00",
+  "generated_at": "2026-12-07T03:41:03-06:00",
   "posts": [
+    {
+      "id": "93eae644-0e7e-438a-8963-dd1925734cf5",
+      "kicker": "Faster, still capped",
+      "title": "Kstuff-ng brings FPKG to PS5 firmware 12.00–13.60",
+      "category": "Gaming",
+      "published_at": "2026-12-07T03:39:00-06:00",
+      "excerpt": "The December 6 update to version 1.04 speeds up startup and FPKG patch installation. It only helps consoles already jailbroken on firmware 13.60 or lower, and going past 13.60 puts a console outside…",
+      "body": "[The December 6 update to version 1.04](https://scenegaming.com/en/news/kstuff-ng-1-00-beta-integra-el-soporte-fpkg-para-ps5) speeds up startup and FPKG patch installation.\nIt only helps consoles already jailbroken on firmware 13.60 or lower, and going past 13.60 puts a console outside its range.",
+      "url": "https://scenegaming.com/en/news/kstuff-ng-1-00-beta-integra-el-soporte-fpkg-para-ps5",
+      "icon": "🎮",
+      "image_url": "https://onejailbreak.com/site/assets/files/3951/debug-settings.544x0.webp"
+    },
     {
       "id": "206dd731-b072-4eb3-8db9-6fbbd67fd48d",
       "kicker": "The tag changes today",
