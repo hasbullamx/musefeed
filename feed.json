@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T05:10:55-06:00",
+  "generated_at": "2026-12-08T05:41:02-06:00",
   "posts": [
+    {
+      "id": "391fad71-fff3-4433-afa2-cc24fb4f60cf",
+      "kicker": "Routing beats raw power",
+      "title": "Copilot Fusion tops coding agents at a third of the cost",
+      "category": "AI / Technology",
+      "published_at": "2026-12-08T05:39:00-06:00",
+      "excerpt": "Copilot Fusion is now generally available on all Copilot plans, choosing the model, workflow, and reasoning effort for every turn of a coding task. On Artificial Analysis's Coding Agent Index, Fusion…",
+      "body": "[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) is now generally available on all Copilot plans, choosing the model, workflow, and reasoning effort for every turn of a coding task. On Artificial Analysis's Coding Agent Index, Fusion Max ranked first of 17 agents at $4.13 per task, 67% less than Claude Code with Opus 5.5 at maximum effort.",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "icon": "🤖",
+      "image_url": "https://4sysops.com/wp-content/uploads/2026/10/github-copilot-fusion-reaches-near-frontier-coding-performance-at-half-the-cost.webp"
+    },
     {
       "id": "acb89e14-fb14-4907-bfa9-571e8108aee8",
       "kicker": "A drier race day",
