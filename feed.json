@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T17:11:16-06:00",
+  "generated_at": "2026-12-08T17:41:30-06:00",
   "posts": [
+    {
+      "id": "fd70100f-3101-444f-81fe-edb956f62970",
+      "kicker": "Brownsville to the Cape",
+      "title": "SpaceX ships Starship booster to Florida",
+      "category": "Texas / Regional Developments",
+      "published_at": "2026-12-08T17:39:00-06:00",
+      "excerpt": "The Super Heavy booster is leaving the Port of Brownsville for Kennedy Space Center aboard the barge You'll Thank Me Later. It travels without its 33 Raptor engines, which will be installed in…",
+      "body": "[The Super Heavy booster is leaving the Port of Brownsville for Kennedy Space Center](https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch) aboard the barge You'll Thank Me Later. It travels without its 33 Raptor engines, which will be installed in Florida after initial tests at the launch site.",
+      "url": "https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch",
+      "icon": "🤠",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/7kfVsLTUSFXa8rjEHsoBTD.jpg"
+    },
     {
       "id": "391fad71-fff3-4433-afa2-cc24fb4f60cf",
       "kicker": "Routing beats raw power",
@@ -121,18 +133,6 @@
       "url": "https://www.kwbu.org/news-from-across-texas/2026-12-04/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex",
       "icon": "🤠",
       "image_url": "https://jabberwocking.com/wp-content/uploads/2024/10/blog_boca_chica_starbase.jpg"
-    },
-    {
-      "id": "19013a8e-96e3-4167-bf9b-0615febfe981",
-      "kicker": "No code, just describe it",
-      "title": "Copilot Code builds Windows apps from plain English",
-      "category": "AI / Technology",
-      "published_at": "2026-12-05T17:20:00-06:00",
-      "excerpt": "Microsoft has begun testing Copilot Code in Windows 11, letting Insiders build apps, dashboards, and automations using natural language prompts. For now it reaches only select Windows Insiders in the…",
-      "body": "Microsoft has begun testing [Copilot Code in Windows 11](https://www.neowin.net/news/microsoft-wants-everyone-to-build-apps-directly-in-windows-11-using-copilot-code/), letting Insiders build apps, dashboards, and automations using natural language prompts. For now it reaches only select Windows Insiders in the U.S. and Canada with a personal Microsoft account and a Microsoft 365 Premium or Pro subscription.",
-      "url": "https://www.neowin.net/news/microsoft-wants-everyone-to-build-apps-directly-in-windows-11-using-copilot-code/",
-      "icon": "🤖",
-      "image_url": "https://petri.com/wp-content/uploads/2024/02/Copilot-on-Windows-610x387.jpeg"
     }
   ]
 }
