@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T05:11:19-06:00",
+  "generated_at": "2026-12-09T05:41:33-06:00",
   "posts": [
+    {
+      "id": "819f1136-1e3e-405c-8722-75b18256593a",
+      "kicker": "Offline at last",
+      "title": "PS5-LiteJB runs the jailbreak offline from one icon",
+      "category": "Gaming",
+      "published_at": "2026-12-09T05:40:00-06:00",
+      "excerpt": "PS5-LiteJB starts the PS5 jailbreak from a home-screen icon, with no outside server and no internet, on firmware 3.00 to 13.60. After a one-time install, the exploit page stays in the console's cache.",
+      "body": "[PS5-LiteJB](https://www.tgames.fr/en/news/12625-ps5-litejb-jailbreak-ps5-hors-ligne-en-une-icone) starts the PS5 jailbreak from a home-screen icon, with no outside server and no internet, on firmware 3.00 to 13.60. After a one-time install, the exploit page stays in the console's cache.",
+      "url": "https://www.tgames.fr/en/news/12625-ps5-litejb-jailbreak-ps5-hors-ligne-en-une-icone",
+      "icon": "🎮",
+      "image_url": "https://i.ibb.co/gMcPjQgV/3.jpg"
+    },
     {
       "id": "fd70100f-3101-444f-81fe-edb956f62970",
       "kicker": "Brownsville to the Cape",
@@ -121,18 +133,6 @@
       "url": "https://newstro.com/articles/pennsylvania-children-deportation-orders-protections-end-2026.html",
       "icon": "📰",
       "image_url": "https://substackcdn.com/image/fetch/$s_!-Pp3!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f615381-6b07-40c8-8d50-d3d6c51458fe_5757x3838.jpeg"
-    },
-    {
-      "id": "fd7e3a74-72a4-456c-b548-2d395f095587",
-      "kicker": "Back on the table",
-      "title": "Texas parks revive sale of Boca Chica parkland to SpaceX",
-      "category": "Texas Regional",
-      "published_at": "2026-12-06T05:39:00-06:00",
-      "excerpt": "Texas parks commissioners will meet behind closed doors December 11 to start the public-notice process for selling 1,300 acres in Cameron County to SpaceX. The agency says no vote will be taken,…",
-      "body": "[Texas parks commissioners](https://www.kwbu.org/news-from-across-texas/2026-12-04/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex) will meet behind closed doors December 11 to start the public-notice process for selling 1,300 acres in Cameron County to SpaceX. The agency says no vote will be taken, despite Gov.-elect Gina Hinojosa's request to hold off during her transition.",
-      "url": "https://www.kwbu.org/news-from-across-texas/2026-12-04/texas-parks-officials-revive-proposed-sale-of-boca-chica-state-park-to-elon-musks-spacex",
-      "icon": "🤠",
-      "image_url": "https://jabberwocking.com/wp-content/uploads/2024/10/blog_boca_chica_starbase.jpg"
     }
   ]
 }
