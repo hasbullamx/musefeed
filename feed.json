@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T19:11:45-06:00",
+  "generated_at": "2026-12-09T19:41:28-06:00",
   "posts": [
     {
       "id": "88a02afc-0bda-4e23-a61d-b7b79ff529d7",
@@ -121,18 +121,6 @@
       "url": "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/amp/",
       "icon": "📰",
       "image_url": "https://www.tuttotech.net/wp-content/uploads/2025/06/Diapositiva18.png"
-    },
-    {
-      "id": "ba06032f-3321-4242-a995-bead3e26c265",
-      "kicker": "For the big repos",
-      "title": "Mistral Vibe brings coding agents to chonky codebases",
-      "category": "AI / Technology",
-      "published_at": "2026-12-06T19:39:00-06:00",
-      "excerpt": "Mistral Vibe turns Le Chat into a coding agent for large, long-lived codebases. Pro costs $14.99 per month for all-day coding.",
-      "body": "[Mistral Vibe](https://genznewz.com/mistral-vibe-brings-coding-agents-to-chonky-codebases) turns Le Chat into a coding agent for large, long-lived codebases. Pro costs $14.99 per month for all-day coding.",
-      "url": "https://genznewz.com/mistral-vibe-brings-coding-agents-to-chonky-codebases",
-      "icon": "🤖",
-      "image_url": "https://pin.fontofweb.com/9159"
     }
   ]
 }
