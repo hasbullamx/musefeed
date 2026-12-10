@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T05:11:16-06:00",
+  "generated_at": "2026-12-10T05:41:13-06:00",
   "posts": [
+    {
+      "id": "73f5b097-a872-4e04-8350-749ca9e1dd0d",
+      "kicker": "Out of your laptop",
+      "title": "Ringleader runs coding agents in isolated workstations",
+      "category": "AI Technology",
+      "published_at": "2026-12-10T05:39:00-06:00",
+      "excerpt": "Published Dec 10, 2026, 5:39 AM: Ringleader runs Claude Code, Codex, and other coding agents side by side in isolated Linux virtual machines, keeping your SSH keys and cloud credentials off the…",
+      "body": "Published Dec 10, 2026, 5:39 AM: [Ringleader](https://ringleader.dev/blog/introducing-ringleader/) runs Claude Code, Codex, and other coding agents side by side in isolated Linux virtual machines, keeping your SSH keys and cloud credentials off the workstation. The free Mac and Windows app lets you check in on sessions from your phone browser.",
+      "url": "https://ringleader.dev/blog/introducing-ringleader/",
+      "icon": "🤖",
+      "image_url": "https://data.ibtimes.sg/en/full/96405/ai-agents.jpg?w=545&h=337&l=50&t=40"
+    },
     {
       "id": "88a02afc-0bda-4e23-a61d-b7b79ff529d7",
       "kicker": "A fraudulent sponsor application",
@@ -61,18 +73,6 @@
       "url": "https://weather.com/us/tx/city/brownsville/tenday",
       "icon": "🏈",
       "image_url": "https://i.ytimg.com/vi/CylXpY_Jof8/hqdefault.jpg"
-    },
-    {
-      "id": "7afc33e6-a19a-4807-81df-70e62636f177",
-      "kicker": "Court was the way out",
-      "title": "Teen released from ORR custody after six months",
-      "category": "ORR / UAC",
-      "published_at": "2026-12-07T05:39:00-06:00",
-      "excerpt": "ECBAWM won the release of a teenager ORR had held for over six months, after filing a habeas petition on November 12. Custody for unaccompanied children now averages six months, against 44 days from…",
-      "body": "[ECBAWM](https://ecbawm.com/news/ecbawm-secures-release-of-unaccompanied-immigrant-teen-from-unlawful-federal-custody/) won the release of a teenager ORR had held for over six months, after filing a habeas petition on November 12. Custody for unaccompanied children now averages six months, against 44 days from 2015 to 2024.",
-      "url": "https://ecbawm.com/news/ecbawm-secures-release-of-unaccompanied-immigrant-teen-from-unlawful-federal-custody/",
-      "icon": "📰",
-      "image_url": "https://particle.news/cdn-cgi/image/onerror=redirect,width=640,height=640,format=webp/https://storage.googleapis.com/uploads.mongoosehq.com/url/media/138990560/890ba3dd5de141d1a71c10fb77b98b3e71dded9679f66f5a6ffb941251e8c1be"
     }
   ]
 }
