@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T16:11:17-06:00",
+  "generated_at": "2026-12-10T16:41:35-06:00",
   "posts": [
     {
       "id": "73f5b097-a872-4e04-8350-749ca9e1dd0d",
@@ -61,18 +61,6 @@
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
       "icon": "🤖",
       "image_url": "https://4sysops.com/wp-content/uploads/2026/10/github-copilot-fusion-reaches-near-frontier-coding-performance-at-half-the-cost.webp"
-    },
-    {
-      "id": "acb89e14-fb14-4907-bfa9-571e8108aee8",
-      "kicker": "A drier race day",
-      "title": "Race-day rain odds fall to 20% for Brownsville marathon",
-      "category": "Fitness / Running",
-      "published_at": "2026-12-07T16:39:00-06:00",
-      "excerpt": "Brownsville's December 13 forecast now puts daytime rain at 20%, down from 50%. The thunder now waits until after dark, with storms possible overnight instead of in the afternoon.",
-      "body": "[Brownsville's December 13 forecast](https://weather.com/us/tx/city/brownsville/tenday) now puts daytime rain at 20%, down from 50%. The thunder now waits until after dark, with storms possible overnight instead of in the afternoon.",
-      "url": "https://weather.com/us/tx/city/brownsville/tenday",
-      "icon": "🏈",
-      "image_url": "https://i.ytimg.com/vi/CylXpY_Jof8/hqdefault.jpg"
     }
   ]
 }
