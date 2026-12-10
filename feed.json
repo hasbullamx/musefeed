@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T22:11:24-06:00",
+  "generated_at": "2026-12-09T22:41:11-06:00",
   "posts": [
     {
       "id": "88a02afc-0bda-4e23-a61d-b7b79ff529d7",
@@ -97,18 +97,6 @@
       "url": "https://www.vibecodingresources.com/guides/cursor-is-now-grok-build-what-to-do-before-december-7",
       "icon": "🤖",
       "image_url": "https://storage.ghost.io/c/c0/29/c0291139-5530-4e42-8132-5ec5bf8e096f/content/images/2026/07/cursor-grok.jpg"
-    },
-    {
-      "id": "3abdb693-6460-47cb-b357-c63daf52354f",
-      "kicker": "Storms on the course",
-      "title": "Thunderstorms due on marathon day",
-      "category": "Fitness / Running",
-      "published_at": "2026-12-06T22:41:00-06:00",
-      "excerpt": "Brownsville's Dec 13 forecast now puts rain at a 50% chance, with thunderstorms expected in the afternoon. Scattered storms continue into the night, so the wet weather outlasts the afternoon.",
-      "body": "[Brownsville's Dec 13 forecast](https://weather.com/us/tx/city/brownsville/tenday) now puts rain at a 50% chance, with thunderstorms expected in the afternoon. Scattered storms continue into the night, so the wet weather outlasts the afternoon.",
-      "url": "https://weather.com/us/tx/city/brownsville/tenday",
-      "icon": "🏈",
-      "image_url": "https://media.deepnewz.com/images/easter-weekend-weather-severe-storms-north-texas-sunny-skies-washington-d-c-87a95256/623c6dd77e92efb39ebb2f827f764daed22c3d53448d5d78027de28171b02c7f.jpeg"
     }
   ]
 }
