@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T17:43:21-06:00",
+  "generated_at": "2026-12-09T18:13:45-06:00",
   "posts": [
+    {
+      "id": "88a02afc-0bda-4e23-a61d-b7b79ff529d7",
+      "kicker": "A fraudulent sponsor application",
+      "title": "Honduran siblings plead guilty to smuggling, fraudulent sponsorship",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-09T17:39:00-06:00",
+      "excerpt": "Published Dec 9, 2026, 5:39 PM: Luis Mendoza Fonseca pleaded guilty today to smuggling an unaccompanied child to the United States and submitting a fraudulent application to ORR to sponsor and gain…",
+      "body": "Published Dec 9, 2026, 5:39 PM: [Luis Mendoza Fonseca pleaded guilty today](https://oig.hhs.gov/fraud/enforcement/illegal-alien-siblings-from-honduras-plead-guilty-to-alien-smuggling-and-fraudulently-sponsoring-unaccompanied-alien-child/) to smuggling an unaccompanied child to the United States and submitting a fraudulent application to ORR to sponsor and gain custody of her. His sister, Rosmery Yambiel Castillo Fonseca, pleaded guilty to the same charges on October 13.",
+      "url": "https://oig.hhs.gov/fraud/enforcement/illegal-alien-siblings-from-honduras-plead-guilty-to-alien-smuggling-and-fraudulently-sponsoring-unaccompanied-alien-child/",
+      "icon": "📰",
+      "image_url": "https://www.laprensa.hn/binrepository/1201x901/0c0/1200d630/none/11004/WLPI/la-prensa-honduras-1260x945-2025-0_11616696_20250810142033.jpg"
+    },
     {
       "id": "819f1136-1e3e-405c-8722-75b18256593a",
       "kicker": "Offline at last",
