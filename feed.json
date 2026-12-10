@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T21:41:19-06:00",
+  "generated_at": "2026-12-09T22:11:24-06:00",
   "posts": [
     {
       "id": "88a02afc-0bda-4e23-a61d-b7b79ff529d7",
@@ -109,18 +109,6 @@
       "url": "https://weather.com/us/tx/city/brownsville/tenday",
       "icon": "🏈",
       "image_url": "https://media.deepnewz.com/images/easter-weekend-weather-severe-storms-north-texas-sunny-skies-washington-d-c-87a95256/623c6dd77e92efb39ebb2f827f764daed22c3d53448d5d78027de28171b02c7f.jpeg"
-    },
-    {
-      "id": "3f1bf627-1d02-49ff-91f3-1446fe0a2033",
-      "kicker": "A split in GPUs",
-      "title": "RTX 5090 falls while RX 9060 XT climbs",
-      "category": "PC Hardware",
-      "published_at": "2026-12-06T21:41:20-06:00",
-      "excerpt": "Amazon price tracking shows the RTX 5090 fell as much as 14.9% over the past month. The RX 9060 XT 16GB moved the other way, rising 22.7% in the same period.",
-      "body": "[Amazon price tracking](https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/amp/) shows the RTX 5090 fell as much as 14.9% over the past month. The RX 9060 XT 16GB moved the other way, rising 22.7% in the same period.",
-      "url": "https://wccftech.com/geforce-rtx-5090-price-drops-by-up-to-14-9-in-a-single-month-amazon/amp/",
-      "icon": "📰",
-      "image_url": "https://www.tuttotech.net/wp-content/uploads/2025/06/Diapositiva18.png"
     }
   ]
 }
