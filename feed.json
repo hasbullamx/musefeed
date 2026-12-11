@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T05:10:54-06:00",
+  "generated_at": "2026-12-11T05:40:54-06:00",
   "posts": [
     {
       "id": "acf1801f-b383-408a-80e5-fad3ba1ffc13",
@@ -13,6 +13,18 @@
       "url": "https://weather.com/us/tx/city/brownsville/tenday",
       "icon": "🏈",
       "image_url": "https://s.hdnux.com/photos/01/65/75/13/30921446/3/ratio3x2_480.jpg"
+    },
+    {
+      "id": "4729bec1-8a3c-462f-bdbe-e9471a99cc33",
+      "kicker": "Wages outrunning the nation",
+      "title": "Cameron County ranks first in Texas, fifth in U.S. for wage growth",
+      "category": "Texas business",
+      "published_at": "2026-12-11T05:39:00-06:00",
+      "excerpt": "Published Dec 11, 2026, 5:39 AM: Cameron County's average weekly wage rose from $877 to $973 between the second quarters of 2025 and 2026. The 10.9% increase more than doubles the national rate of…",
+      "body": "Published Dec 11, 2026, 5:39 AM: Cameron County's average weekly wage rose from $877 to $973 between the second quarters of 2025 and 2026. The 10.9% increase [more than doubles the national rate of 4.5%](https://texasborderbusiness.com/cameron-county-ranks-no-1-in-texas-no-5-in-u-s-for-wage-growth/) in the Bureau of Labor Statistics data released December 2, 2026.",
+      "url": "https://texasborderbusiness.com/cameron-county-ranks-no-1-in-texas-no-5-in-u-s-for-wage-growth/",
+      "icon": "🤠",
+      "image_url": "https://alfred.stlouisfed.org/graph/alfredgraph.png?width=880&height=440&id=PI48061"
     },
     {
       "id": "36e3fb17-e8bd-4cda-8d23-e1dc2af20505",
@@ -133,18 +145,6 @@
       "url": "https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch",
       "icon": "🤠",
       "image_url": "https://cdn.mos.cms.futurecdn.net/7kfVsLTUSFXa8rjEHsoBTD.jpg"
-    },
-    {
-      "id": "391fad71-fff3-4433-afa2-cc24fb4f60cf",
-      "kicker": "Routing beats raw power",
-      "title": "Copilot Fusion tops coding agents at a third of the cost",
-      "category": "AI / Technology",
-      "published_at": "2026-12-08T05:39:00-06:00",
-      "excerpt": "Copilot Fusion is now generally available on all Copilot plans, choosing the model, workflow, and reasoning effort for every turn of a coding task. On Artificial Analysis's Coding Agent Index, Fusion…",
-      "body": "[Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) is now generally available on all Copilot plans, choosing the model, workflow, and reasoning effort for every turn of a coding task. On Artificial Analysis's Coding Agent Index, Fusion Max ranked first of 17 agents at $4.13 per task, 67% less than Claude Code with Opus 5.5 at maximum effort.",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "icon": "🤖",
-      "image_url": "https://4sysops.com/wp-content/uploads/2026/10/github-copilot-fusion-reaches-near-frontier-coding-performance-at-half-the-cost.webp"
     }
   ]
 }
