@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T17:10:53-06:00",
+  "generated_at": "2026-12-11T17:41:06-06:00",
   "posts": [
+    {
+      "id": "57656bf1-bfb4-4842-9524-0b3f39ef5c16",
+      "kicker": "Deadline moved",
+      "title": "ORR residential-care funding now closes January 4",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-11T17:39:00-06:00",
+      "excerpt": "Published Dec 11, 2026, 5:39 PM: A revised announcement posted December 2, 2026 sets the close for ORR's Residential Services for Unaccompanied Alien Children. Individual awards run from $2 million…",
+      "body": "Published Dec 11, 2026, 5:39 PM: A revised announcement posted December 2, 2026 sets the close for ORR's [Residential Services for Unaccompanied Alien Children](https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9). Individual awards run from $2 million to $30 million.",
+      "url": "https://simpler.grants.gov/opportunity/faf2c812-0749-4c34-9189-cea5f9af3cf9",
+      "icon": "📰",
+      "image_url": "https://armoneyandpolitics.com/wp-content/uploads/2016/09/nursing-home-resident-585x390.jpg"
+    },
     {
       "id": "acf1801f-b383-408a-80e5-fad3ba1ffc13",
       "kicker": "Two days out",
@@ -133,18 +145,6 @@
       "url": "https://www.tgames.fr/en/news/12625-ps5-litejb-jailbreak-ps5-hors-ligne-en-une-icone",
       "icon": "🎮",
       "image_url": "https://i.ibb.co/gMcPjQgV/3.jpg"
-    },
-    {
-      "id": "fd70100f-3101-444f-81fe-edb956f62970",
-      "kicker": "Brownsville to the Cape",
-      "title": "SpaceX ships Starship booster to Florida",
-      "category": "Texas / Regional Developments",
-      "published_at": "2026-12-08T17:39:00-06:00",
-      "excerpt": "The Super Heavy booster is leaving the Port of Brownsville for Kennedy Space Center aboard the barge You'll Thank Me Later. It travels without its 33 Raptor engines, which will be installed in…",
-      "body": "[The Super Heavy booster is leaving the Port of Brownsville for Kennedy Space Center](https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch) aboard the barge You'll Thank Me Later. It travels without its 33 Raptor engines, which will be installed in Florida after initial tests at the launch site.",
-      "url": "https://www.cfpublic.org/2026-12-08/spacex-ships-starship-parts-to-florida-ahead-of-first-space-coast-launch",
-      "icon": "🤠",
-      "image_url": "https://cdn.mos.cms.futurecdn.net/7kfVsLTUSFXa8rjEHsoBTD.jpg"
     }
   ]
 }
