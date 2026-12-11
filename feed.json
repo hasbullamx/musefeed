@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T19:41:29-06:00",
+  "generated_at": "2026-12-10T20:11:50-06:00",
   "posts": [
+    {
+      "id": "f30c3137-507f-4216-b662-7da90cf5bf24",
+      "kicker": "Private, for now",
+      "title": "PS5 firmware 14.40 reportedly jailbroken a week after release",
+      "category": "Gaming",
+      "published_at": "2026-12-10T19:40:00-06:00",
+      "excerpt": "Published Dec 10, 2026, 7:40 PM: Developer Mansour posted on December 9 that PS5 firmware 14.40 was completely done, with a clip booting Iron Lung and then Minecraft. No code or release date has…",
+      "body": "Published Dec 10, 2026, 7:40 PM: Developer Mansour [posted on December 9](https://www.little7.net/posts/2026/12/ps5-s-latest-firmware-reportedly-jailbroken-just-one-week-af-204027/) that PS5 firmware 14.40 was completely done, with a clip booting Iron Lung and then Minecraft. No code or release date has followed, so the public jailbreak still stops at firmware 13.60.",
+      "url": "https://www.little7.net/posts/2026/12/ps5-s-latest-firmware-reportedly-jailbroken-just-one-week-af-204027/",
+      "icon": "🎮",
+      "image_url": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/4043040-ps5console.jpg"
+    },
     {
       "id": "c4e8b448-b63b-4f71-9588-d8cad891b595",
       "kicker": "A Texas order unanswered",
