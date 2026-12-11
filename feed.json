@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T01:10:54-06:00",
+  "generated_at": "2026-12-11T01:40:58-06:00",
   "posts": [
+    {
+      "id": "36e3fb17-e8bd-4cda-8d23-e1dc2af20505",
+      "kicker": "Free, briefly",
+      "title": "Muse Ember 1.1 free through December 15",
+      "category": "AI Technology",
+      "published_at": "2026-12-11T01:38:00-06:00",
+      "excerpt": "Published Dec 11, 2026, 1:38 AM: Meta says Muse Ember 1.1 roughly halves the cost per task versus Ember 1.0. After the free window, pricing is $0.07 per million input tokens and $0.35 per million…",
+      "body": "Published Dec 11, 2026, 1:38 AM: Meta says [Muse Ember 1.1](https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/) roughly halves the cost per task versus Ember 1.0. After the free window, pricing is $0.07 per million input tokens and $0.35 per million output tokens.",
+      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "icon": "🤖",
+      "image_url": "https://sandbox.choosemuse.com/cdn/shop/files/Track_Measure.png?v=1679602102&width=750"
+    },
     {
       "id": "3c8042af-556f-45fd-9c8f-1871d00fde96",
       "kicker": "A faster route in",
