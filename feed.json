@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T23:11:32-06:00",
+  "generated_at": "2026-12-10T23:40:52-06:00",
   "posts": [
+    {
+      "id": "3c8042af-556f-45fd-9c8f-1871d00fde96",
+      "kicker": "A faster route in",
+      "title": "EEOC adopts final rule revising federal-sector complaint process",
+      "category": "Federal workforce",
+      "published_at": "2026-12-10T23:39:00-06:00",
+      "excerpt": "Published Dec 10, 2026, 11:39 PM: The EEOC voted 2-1 on December 7, approving a rewrite of how federal employees and applicants bring discrimination complaints, effective April 8, 2027. Mandatory…",
+      "body": "Published Dec 10, 2026, 11:39 PM: The EEOC [voted 2-1 on December 7](https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal), approving a rewrite of how federal employees and applicants bring discrimination complaints, effective April 8, 2027. Mandatory pre-complaint counseling is replaced by a streamlined request for resolution.",
+      "url": "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal",
+      "icon": "📰",
+      "image_url": "https://blogs.duanemorris.com/classactiondefense/wp-content/uploads/sites/56/2026/08/GettyImages-1179493116.jpg"
+    },
     {
       "id": "84ae7680-a365-46fe-a9d4-7f9de6f5f279",
       "kicker": "Still falling after Cyber Week",
