@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T03:10:53-06:00",
+  "generated_at": "2026-12-11T03:40:52-06:00",
   "posts": [
+    {
+      "id": "acf1801f-b383-408a-80e5-fad3ba1ffc13",
+      "kicker": "Two days out",
+      "title": "Brownsville marathon now calls for 10% rain Sunday",
+      "category": "Fitness / Running",
+      "published_at": "2026-12-11T07:39:00-06:00",
+      "excerpt": "Published Dec 11, 2026, 7:39 AM: Brownsville's December 13 forecast now puts rain at 10%, down from 20% in the Dec 7 forecast. Sunday tops out at 28°C.",
+      "body": "Published Dec 11, 2026, 7:39 AM: Brownsville's [December 13 forecast](https://weather.com/us/tx/city/brownsville/tenday) now puts rain at 10%, down from 20% in the Dec 7 forecast. Sunday tops out at 28°C.",
+      "url": "https://weather.com/us/tx/city/brownsville/tenday",
+      "icon": "🏈",
+      "image_url": "https://s.hdnux.com/photos/01/65/75/13/30921446/3/ratio3x2_480.jpg"
+    },
     {
       "id": "36e3fb17-e8bd-4cda-8d23-e1dc2af20505",
       "kicker": "Free, briefly",
