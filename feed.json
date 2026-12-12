@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T05:11:22-06:00",
+  "generated_at": "2026-12-12T05:41:18-06:00",
   "posts": [
+    {
+      "id": "8a471af0-5977-40b9-903b-b78882072be1",
+      "kicker": "More grind, same rate",
+      "title": "OpenAI unveils GPT-6.3 Astra to keep pace with Anthropic",
+      "category": "AI Technology",
+      "published_at": "2026-12-12T05:39:00-06:00",
+      "excerpt": "Published Dec 12, 2026, 5:39 AM: GPT-6.3 Astra adds a persistent mode that can grind more than a day on a single problem. OpenAI says it outperformed Claude Fable 5.2 on complex coding tasks at an…",
+      "body": "Published Dec 12, 2026, 5:39 AM: [GPT-6.3 Astra](https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece) adds a persistent mode that can grind more than a day on a single problem. OpenAI says it outperformed Claude Fable 5.2 on complex coding tasks at an estimated one-tenth the cost per task.",
+      "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece",
+      "icon": "🤖",
+      "image_url": "https://img.jiemian.com/101/original/202694/8004c55f790f543c55dedd242ca14190.jpg"
+    },
     {
       "id": "57656bf1-bfb4-4842-9524-0b3f39ef5c16",
       "kicker": "Deadline moved",
@@ -133,18 +145,6 @@
       "url": "https://oig.hhs.gov/fraud/enforcement/illegal-alien-siblings-from-honduras-plead-guilty-to-alien-smuggling-and-fraudulently-sponsoring-unaccompanied-alien-child/",
       "icon": "📰",
       "image_url": "https://www.laprensa.hn/binrepository/1201x901/0c0/1200d630/none/11004/WLPI/la-prensa-honduras-1260x945-2025-0_11616696_20250810142033.jpg"
-    },
-    {
-      "id": "819f1136-1e3e-405c-8722-75b18256593a",
-      "kicker": "Offline at last",
-      "title": "PS5-LiteJB runs the jailbreak offline from one icon",
-      "category": "Gaming",
-      "published_at": "2026-12-09T05:40:00-06:00",
-      "excerpt": "PS5-LiteJB starts the PS5 jailbreak from a home-screen icon, with no outside server and no internet, on firmware 3.00 to 13.60. After a one-time install, the exploit page stays in the console's cache.",
-      "body": "[PS5-LiteJB](https://www.tgames.fr/en/news/12625-ps5-litejb-jailbreak-ps5-hors-ligne-en-une-icone) starts the PS5 jailbreak from a home-screen icon, with no outside server and no internet, on firmware 3.00 to 13.60. After a one-time install, the exploit page stays in the console's cache.",
-      "url": "https://www.tgames.fr/en/news/12625-ps5-litejb-jailbreak-ps5-hors-ligne-en-une-icone",
-      "icon": "🎮",
-      "image_url": "https://i.ibb.co/gMcPjQgV/3.jpg"
     }
   ]
 }
