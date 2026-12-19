@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-19T11:41:20-06:00",
+  "posts": [
+    {
+      "id": "891e6aba-e723-4936-bdfb-c62c030e25eb",
+      "kicker": "Effort, sequenced",
+      "title": "Ramping squat effort matched steady effort for strength",
+      "category": "Strength Training",
+      "published_at": "2026-12-19T05:38:00-06:00",
+      "excerpt": "With average velocity loss matched at 20%, progressive and stable squat programs produced comparable strength and jump gains over eight weeks. The progressive group increased every muscle-size…",
+      "body": "With average velocity loss matched at 20%, [progressive and stable squat programs](https://pubmed.ncbi.nlm.nih.gov/43198517/) produced comparable strength and jump gains over eight weeks. The progressive group increased every muscle-size measure, but that hypertrophy edge did not reach statistical significance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198517/",
+      "icon": "📰",
+      "image_url": "https://startingstrength.com/contentimg/_featured/20231026-squat.jpg"
+    },
+    {
+      "id": "2c673e43-aac6-4fef-8618-946ba06f299d",
+      "kicker": "Cheaper by saying less",
+      "title": "Google launches Gemini Helium for high-volume workloads",
+      "category": "AI Technology",
+      "published_at": "2026-12-18T21:00:00-06:00",
+      "excerpt": "Gemini Helium is rolling out in the Gemini API, Google AI Studio and Google Antigravity. Google says it lowers estimated live coding costs by 20% to 30% at medium thinking in its internal tests.",
+      "body": "[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) is rolling out in the Gemini API, Google AI Studio and Google Antigravity. Google says it lowers estimated live coding costs by 20% to 30% at medium thinking in its internal tests.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "icon": "🤖",
+      "image_url": "https://data.sitech.ge/storage/v1/object/public/blog-covers/covers/google-unveils-gemini-helium-for-high-volume-workloads-and-compl.jpg"
+    },
+    {
+      "id": "e8e2adbe-2b3d-431f-a9be-1297bc91f23f",
+      "kicker": "Removal orders climb",
+      "title": "U.S. ordered record number of unaccompanied kids removed in 2026",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-18T05:38:00-06:00",
+      "excerpt": "Immigration judges have ordered more than 30,000 unaccompanied children to leave the country so far in 2026, more than in any year in the previous decade. Legal organizations told NPR that faster…",
+      "body": "Immigration judges have [ordered more than 30,000 unaccompanied children to leave the country so far in 2026](https://www.weku.org/npr-news/2026-12-17/due-process-rights-trampled-u-s-deported-record-number-of-unaccompanied-kids-in-2026), more than in any year in the previous decade. Legal organizations told NPR that faster immigration court proceedings and July's disruption to federally funded legal services contributed to the record.",
+      "url": "https://www.weku.org/npr-news/2026-12-17/due-process-rights-trampled-u-s-deported-record-number-of-unaccompanied-kids-in-2026",
+      "icon": "📰",
+      "image_url": "https://allydaily.com/_next/image?url=https%3A%2F%2Fcdn.allydaily.com%2Fallydaily%2Fpublic%2Farticles%2Fc77c02d10c8c481d881d33864fc191c2.avif&w=3840&q=75"
+    },
+    {
+      "id": "b75d28cb-9f18-4637-b691-ec19aad558c4",
+      "kicker": "Models without lock-in",
+      "title": "Perplexity launches coding agent across local, remote and cloud",
+      "category": "AI Technology",
+      "published_at": "2026-12-18T00:09:00-06:00",
+      "excerpt": "Perplexity for Engineering became available December 17 in the Mac app and CLI on macOS and Linux for Pro, Max and Enterprise subscribers. You can switch frontier models mid-session instead of…",
+      "body": "[Perplexity for Engineering](https://www.siliconreport.com/perplexity-launches-coding-agent-spanning-local-remote-and-cloud) became available December 17 in the Mac app and CLI on macOS and Linux for Pro, Max and Enterprise subscribers. You can switch frontier models mid-session instead of committing a whole task to one provider.",
+      "url": "https://www.siliconreport.com/perplexity-launches-coding-agent-spanning-local-remote-and-cloud",
+      "icon": "🤖",
+      "image_url": "https://codewithme.ai/_next/image?url=https%3A%2F%2Fyddgwlvqvmfikzvuuhdf.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fblog-images%2Fblog-heroes%2F59-9ba417e3-b2b9-4877-8e91-2adfe23afd54.jpg&w=3840&q=75&dpl=dpl_BEcqtpssNCAVt5EWZ4hCSnKFdZwc"
+    },
+    {
+      "id": "b6fd04d4-821b-4f0a-a7f3-2f1053b41a9a",
+      "kicker": "Suspension falls short",
+      "title": "House rejects unaccompanied children bill 204-213",
+      "category": "ORR / UAC",
+      "published_at": "2026-12-17T05:44:00-06:00",
+      "excerpt": "The House voted 204 to 213 on December 16 against suspending the rules to pass H.R. 11158. That failure does not kill the bill under regular order, and House leaders have announced no plan to bring…",
+      "body": "The House [voted 204 to 213](https://gsmglobalnews.com/article/d20261216-hr11158vote1.html) on December 16 against suspending the rules to pass H.R. 11158. That failure does not kill the bill under regular order, and House leaders have announced no plan to bring it back under a rule.",
+      "url": "https://gsmglobalnews.com/article/d20261216-hr11158vote1.html",
+      "icon": "📰",
+      "image_url": "https://www.democratienouvelle.ca/wp-content/uploads/2025/03/Etats-Unis-le-gouvernement-prive-environ-26-000-migrants-mineurs.jpg"
+    },
+    {
+      "id": "79bcac5c-c65e-45ea-9f00-a5f109af4a65",
+      "kicker": "Run short, lift heavy",
+      "title": "Short intervals protected squat performance better",
+      "category": "Fitness",
+      "published_at": "2026-12-16T17:38:00-06:00",
+      "excerpt": "In an eight-week trial, adding running intervals to squat training preserved muscle growth in 32 physically active men. Short intervals maintained squat performance better across sessions than long…",
+      "body": "In an eight-week trial, [adding running intervals](https://pubmed.ncbi.nlm.nih.gov/43159536/) to squat training preserved muscle growth in 32 physically active men. Short intervals maintained squat performance better across sessions than long ones did.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159536/",
+      "icon": "📰",
+      "image_url": "https://media.gymingdaily.com/2026/05/tempo-squats-tempo-deadlifts-69f6b5cc5f699.webp"
+    }
+  ]
+}
