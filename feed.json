@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T10:41:26-06:00",
+  "posts": [
+    {
+      "id": "75561b9e-6d64-4184-aa5e-84e85daec2dc",
+      "kicker": "Sixteen, no boss",
+      "title": "Agensh 1.5's 16 coding agents beat one at 43% lower cost",
+      "category": "AI Tools",
+      "published_at": "2026-12-26T01:25:00-06:00",
+      "excerpt": "Microsoft released Agensh 1.5 on December 15 as MIT-licensed open source. Its fixed-budget test is the point: breadth beat one long run across five hard rebuild tasks that split cleanly.",
+      "body": "Microsoft released [Agensh 1.5](https://toolscout-e2i.pages.dev/posts/microsoft-agensh-15-open-source-16-coding-agents-lower-cost-per-task) on December 15 as MIT-licensed open source. Its fixed-budget test is the point: breadth beat one long run across five hard rebuild tasks that split cleanly.",
+      "url": "https://toolscout-e2i.pages.dev/posts/microsoft-agensh-15-open-source-16-coding-agents-lower-cost-per-task",
+      "icon": "🤖",
+      "image_url": "https://cdn.thedailybrief.io/images/hero-image-cmy21q3vc0007jw02c3z238mc.png"
+    },
+    {
+      "id": "12138bd3-80e8-4f93-b6df-d2523fd46bf1",
+      "kicker": "Christmas payload",
+      "title": "nexHEN 1.50 released for PS5 and PS4",
+      "category": "PS5 Homebrew",
+      "published_at": "2026-12-26T01:23:00-06:00",
+      "excerpt": "nexHEN 1.50 came out December 25 with full PS5 support for firmware 14.00 to 14.42. It also updates itself, so you no longer have to copy a new file over for each release.",
+      "body": "[nexHEN 1.50](https://bettergamingyt.com/news/2026-12-25-nexhen-1-50) came out December 25 with full PS5 support for firmware 14.00 to 14.42. It also updates itself, so you no longer have to copy a new file over for each release.",
+      "url": "https://bettergamingyt.com/news/2026-12-25-nexhen-1-50",
+      "icon": "🎮",
+      "image_url": "https://onejailbreak.com/site/assets/files/4455/nexthen.474x0.webp"
+    },
+    {
+      "id": "e373db55-895a-464e-b122-eeb6e88d1603",
+      "kicker": "Negatives, unproven",
+      "title": "Eccentric-only training shows no proven hypertrophy edge",
+      "category": "Strength Training",
+      "published_at": "2026-12-25T01:22:00-06:00",
+      "excerpt": "A December 23 umbrella review found the trial evidence too sparse to establish that eccentric-only or concentric-only training increases local muscle thickness more. Its pooled analysis numerically…",
+      "body": "[A December 23 umbrella review](https://www.mdpi.com/2075-1729/17/1/16) found the trial evidence too sparse to establish that eccentric-only or concentric-only training increases local muscle thickness more. Its pooled analysis numerically favored eccentric work, but the confidence interval included zero.",
+      "url": "https://www.mdpi.com/2075-1729/17/1/16",
+      "icon": "📰",
+      "image_url": "https://www.lyfta.app/_next/image?url=%2Fimages%2Farticles%2Feccentric-training-hypertrophy%2Finline-2.png%3Fv%3D20260907070606&w=1920&q=75"
+    },
+    {
+      "id": "36a0065d-0780-420f-8972-66b34a1705da",
+      "kicker": "Same model, sharper agent",
+      "title": "Mistral's Vibe harness gives Nano an 11-point jump",
+      "category": "AI Tools",
+      "published_at": "2026-12-25T00:42:00-06:00",
+      "excerpt": "Mistral's updated Vibe harness lifted Nano from 31 to 42 on the Artificial Analysis Coding Agent Index without changing the model weights. The gain was not free, with Nano now averaging $0.42 a task,…",
+      "body": "[Mistral's updated Vibe harness](https://geroundtable.com/mistral-vibe-harness-nano-42-flash-47-coding-index/) lifted Nano from 31 to 42 on the Artificial Analysis Coding Agent Index without changing the model weights. The gain was not free, with Nano now averaging $0.42 a task, up from $0.35.",
+      "url": "https://geroundtable.com/mistral-vibe-harness-nano-42-flash-47-coding-index/",
+      "icon": "🤖",
+      "image_url": "https://kingy.ai/wp-content/uploads/2026/12/mistral-vibe-update-cat-climbing-harness-1.jpg"
+    },
+    {
+      "id": "f766279b-575b-4cf7-9a64-23307ed26fa3",
+      "kicker": "Christmas Eve drop",
+      "title": "Developer claims CLANKER jailbreaks PS5 firmware 14.42",
+      "category": "PS5 Jailbreak",
+      "published_at": "2026-12-24T01:38:00-06:00",
+      "excerpt": "Jordy says CLANKER lands at 8:00 AM CT today with full FPKG support, kstuff, and game dumping. He claims every current firmware is jailbreakable, though he did not explicitly name 14.42.",
+      "body": "[Jordy says CLANKER lands at 8:00 AM CT today](https://twistedvoxel.com/ps5-firmware-14-42-jailbreak-clanker/) with full FPKG support, kstuff, and game dumping. He claims every current firmware is jailbreakable, though he did not explicitly name 14.42.",
+      "url": "https://twistedvoxel.com/ps5-firmware-14-42-jailbreak-clanker/",
+      "icon": "🎮",
+      "image_url": "https://onejailbreak.com/site/assets/files/4507/ps5-jailbreak-14-42.jpg"
+    },
+    {
+      "id": "ba3df8c0-04a1-4ec0-a6c8-41e2fd8ad365",
+      "kicker": "Competence over credentials",
+      "title": "OPM drops degree test for 123 series from March 22",
+      "category": "Federal workforce",
+      "published_at": "2026-12-23T21:12:00-06:00",
+      "excerpt": "OPM's December 21 memo replaces the qualification standard for 123 administrative and management series effective March 22, 2027. From that date, education cannot substitute for demonstrating the…",
+      "body": "[OPM's December 21 memo](https://www.opm.gov/chcoc/latest-memos/issuance-of-competency-based-group-qualification-standard-for-administrative-and-management-positions.pdf) replaces the qualification standard for 123 administrative and management series effective March 22, 2027. From that date, education cannot substitute for demonstrating the required competencies.",
+      "url": "https://www.opm.gov/chcoc/latest-memos/issuance-of-competency-based-group-qualification-standard-for-administrative-and-management-positions.pdf",
+      "icon": "📰",
+      "image_url": "https://media.newindianexpress.com/newindianexpress%2F2025-03-03%2F2fw33aup%2FC_1_1_CH1372_107683238.jpg?ar=40%3A21&auto=format%2Ccompress&enlarge=true&mode=crop&ogImage=true&overlay=false&overlay_position=bottom&overlay_width=100&w=1200"
+    }
+  ]
+}
